@@ -1,0 +1,100 @@
+// Shared configuration for every per-version project.
+subprojects {
+	group = 'gg.airclient'
+	version = rootProject.mod_version
+
+	afterEvaluate {
+		base { archivesName = "airclient-${project.ext.mc}" }
+
+		sourceSets.main {
+			java.srcDir rootProject.file('src/shared/java')
+			project.ext.dirs.each { d -> java.srcDir rootProject.file("src/${d}/java") }
+			resources.srcDir rootProject.file('src/shared/resources')
+			// version-specific resources, e.g. shaders in the GLSL dialect of that Minecraft version
+			project.ext.dirs.each { d -> resources.srcDir rootProject.file("src/${d}/resources") }
+		}
+
+		// The mixin list is shared; each version keeps only the mixins that exist in its source sets,
+		// so a version never asks for a mixin class it does not have.
+		processResources.doLast {
+			def file = new File(destinationDir, 'airclient.mixins.json')
+			if (!file.exists()) return
+			def present = [] as Set
+			(['shared'] + project.ext.dirs).each { d ->
+				def dir = rootProject.file("src/${d}/java/gg/airclient/mixin")
+				if (dir.exists()) dir.eachFile { f -> if (f.name.endsWith('.java')) present << f.name - '.java' }
+			}
+			def json = new groovy.json.JsonSlurper().parse(file)
+			json.client = json.client.findAll { present.contains(it) }
+			file.text = groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(json))
+		}
+
+		processResources {
+			def props = [version: project.version, mc: project.ext.mc, java: project.ext.javaRelease]
+			inputs.properties props
+			filesMatching('fabric.mod.json') { expand props }
+			// the module / profile / cosmetics catalogues are shared with the launcher
+			from(rootProject.file('../shared')) {
+				include 'modules.json', 'cosmetics.json', 'profiles/*.json'
+				into 'airclient'
+			}
+			from(rootProject.file('../shared/capes')) {
+				include '*.png'
+				into 'assets/airclient/textures/cape'
+			}
+			from(rootProject.file('../shared/wings')) {
+				include '*.png'
+				into 'assets/airclient/textures/wings'
+			}
+		}
+
+		tasks.withType(JavaCompile).configureEach {
+			options.release = project.ext.javaRelease
+			options.encoding = 'UTF-8'
+			options.compilerArgs += ['-Xmaxerrs', '5000']
+		}
+
+		loom {
+			runs {
+				client {
+					runDir = rootProject.file("run/${project.ext.mc}").path
+					vmArg '-Dair.selftest=' + (System.getenv('AIR_SELFTEST') ?: 'false')
+					vmArg '-Dair.look=' + (System.getenv('AIR_LOOK') ?: 'ember')
+					vmArg '-Dair.knife=' + (System.getenv('AIR_KNIFE') ?: 'butterfly')
+					vmArg '-Dair.finish=' + (System.getenv('AIR_FINISH') ?: 'marble')
+					// AIR_JUMP=<phase>: run only that part of the self-test (after the world setup)
+					vmArg '-Dair.jump=' + (System.getenv('AIR_JUMP') ?: '')
+					// real key presses in the self-test (sends C and Left Alt to the focused game window)
+					vmArg '-Dair.realkeys=' + (System.getenv('AIR_REALKEYS') ?: 'false')
+					vmArg '-Dair.keyscript=' + rootProject.file('tools/press-keys.ps1').path
+				}
+			}
+		}
+	}
+}
+
+tasks.register('buildAll') {
+	dependsOn subprojects.collect { "${it.path}:build" }
+	doLast {
+		def out = file('../launcher/resources/airclient')
+		out.mkdirs()
+		subprojects.each { p ->
+			copy {
+				from p.layout.buildDirectory.dir('libs')
+				include "airclient-${p.ext.mc}-${p.version}.jar"
+				rename { "airclient-${p.ext.mc}.jar" }
+				into out
+			}
+		}
+	}
+}
+
+// Dev helper: writes each version's compile classpath so sig.sh can inspect real signatures.
+subprojects {
+	tasks.register('writeClasspath') {
+		def out = rootProject.layout.buildDirectory.file("cp-${project.name}.txt")
+		def cp = project.provider { project.sourceSets.main.compileClasspath.files.join(';') }
+		outputs.file out
+		doLast { out.get().asFile.text = cp.get() }
+	}
+}

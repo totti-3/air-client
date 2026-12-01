@@ -1,0 +1,43 @@
+{
+ "format": 1,
+ "name": "Survival",
+ "description": "Exploring: coordinates, biome, world info, inventory.",
+ "modules": {
+  "fps": {
+   "enabled": true
+  },
+  "coordinates": {
+   "enabled": true
+  },
+  "direction": {
+   "enabled": true
+  },
+  "biome": {
+   "enabled": true
+  },
+  "world-info": {
+   "enabled": true
+  },
+  "clock": {
+   "enabled": true
+  },
+  "durability": {
+   "enabled": true
+  },
+  "inventory-hud": {
+   "enabled": true
+  },
+  "armor-status": {
+   "enabled": true
+  },
+  "potion-effects": {
+   "enabled": true
+  },
+  "memory": {
+   "enabled": true
+  },
+  "watermark": {
+   "enabled": true
+  }
+ }
+}

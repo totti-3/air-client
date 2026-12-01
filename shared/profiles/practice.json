@@ -1,0 +1,61 @@
+{
+ "format": 1,
+ "name": "Practice",
+ "description": "Everything for duels: reach, combo, CPS, target and stats.",
+ "modules": {
+  "fps": {
+   "enabled": true
+  },
+  "ping": {
+   "enabled": true
+  },
+  "cps": {
+   "enabled": true
+  },
+  "keystrokes": {
+   "enabled": true
+  },
+  "reach-display": {
+   "enabled": true
+  },
+  "combo-counter": {
+   "enabled": true
+  },
+  "target-hud": {
+   "enabled": true
+  },
+  "potion-effects": {
+   "enabled": true
+  },
+  "armor-status": {
+   "enabled": true
+  },
+  "session-stats": {
+   "enabled": true
+  },
+  "hit-particles": {
+   "enabled": true
+  },
+  "crit-effects": {
+   "enabled": true
+  },
+  "damage-indicators": {
+   "enabled": true
+  },
+  "hit-sound": {
+   "enabled": true
+  },
+  "crosshair": {
+   "enabled": true
+  },
+  "hit-color": {
+   "enabled": true
+  },
+  "camera-effects": {
+   "enabled": true
+  },
+  "watermark": {
+   "enabled": true
+  }
+ }
+}

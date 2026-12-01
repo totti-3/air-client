@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "airclient",
+	"version": "${version}",
+	"name": "Air Client",
+	"description": "Air Client - Play freely. HUD, PvP modules and visuals.",
+	"authors": ["Air Client"],
+	"license": "All-Rights-Reserved",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["gg.airclient.AirClient"]
+	},
+	"mixins": ["airclient.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${mc}",
+		"java": ">=${java}",
+		"fabric-api": "*"
+	}
+}

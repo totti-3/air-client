@@ -1,0 +1,19 @@
+{
+ "format": 1,
+ "name": "Minimal",
+ "description": "Just the essentials.",
+ "modules": {
+  "fps": {
+   "enabled": true
+  },
+  "ping": {
+   "enabled": true
+  },
+  "cps": {
+   "enabled": true
+  },
+  "crosshair": {
+   "enabled": true
+  }
+ }
+}

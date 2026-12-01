@@ -1,0 +1,52 @@
+{
+ "format": 1,
+ "name": "SkyWars",
+ "description": "Projectiles and loot: trails, counters, armor.",
+ "modules": {
+  "fps": {
+   "enabled": true
+  },
+  "ping": {
+   "enabled": true
+  },
+  "cps": {
+   "enabled": true
+  },
+  "keystrokes": {
+   "enabled": true
+  },
+  "armor-status": {
+   "enabled": true
+  },
+  "potion-effects": {
+   "enabled": true
+  },
+  "arrow-counter": {
+   "enabled": true
+  },
+  "block-counter": {
+   "enabled": true
+  },
+  "target-hud": {
+   "enabled": true
+  },
+  "projectile-trails": {
+   "enabled": true
+  },
+  "hit-particles": {
+   "enabled": true
+  },
+  "kill-effects": {
+   "enabled": true
+  },
+  "kill-counter": {
+   "enabled": true
+  },
+  "crosshair": {
+   "enabled": true
+  },
+  "watermark": {
+   "enabled": true
+  }
+ }
+}

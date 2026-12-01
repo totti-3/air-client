@@ -1,0 +1,14 @@
+plugins {
+	id 'net.fabricmc.fabric-loom' version "${loom_version}"
+}
+
+ext.mc = '26.3'
+ext.javaRelease = 25
+// source folders compiled in addition to src/shared
+ext.dirs = ['compat26', 'mc263']
+
+dependencies {
+	minecraft "com.mojang:minecraft:26.3"
+	implementation "net.fabricmc:fabric-loader:${loader_version}"
+	implementation "net.fabricmc.fabric-api:fabric-api:0.166.2+26.3"
+}

@@ -1,0 +1,10065 @@
+{
+ "format": 1,
+ "supportedVersions": [
+  "1.21.11",
+  "26.3"
+ ],
+ "defaultMenuKey": 344,
+ "categories": [
+  {
+   "id": "pvp",
+   "name": "PvP",
+   "description": "Combat information and feedback"
+  },
+  {
+   "id": "visuals",
+   "name": "Visuals",
+   "description": "PvP effects and visual tweaks"
+  },
+  {
+   "id": "hud",
+   "name": "HUD",
+   "description": "On-screen information"
+  },
+  {
+   "id": "performance",
+   "name": "Performance",
+   "description": "Frame rate and diagnostics"
+  },
+  {
+   "id": "cosmetics",
+   "name": "Cosmetics",
+   "description": "Personal effects"
+  }
+ ],
+ "hudCommon": {
+  "scale": {
+   "min": 0.5,
+   "max": 3,
+   "default": 1
+  },
+  "opacity": {
+   "min": 0.1,
+   "max": 1,
+   "default": 1
+  },
+  "rotation": {
+   "min": -180,
+   "max": 180,
+   "default": 0
+  }
+ },
+ "modules": [
+  {
+   "id": "cps",
+   "name": "CPS Counter",
+   "category": "pvp",
+   "description": "Left and right clicks per second with a click pulse animation.",
+   "hud": {
+    "x": 0.01,
+    "y": 0.12,
+    "w": 58,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "left",
+     "name": "Show left CPS",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "right",
+     "name": "Show right CPS",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "pulse",
+     "name": "Click animation",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "format",
+     "name": "Format",
+     "type": "enum",
+     "default": "L | R CPS",
+     "options": [
+      "L | R CPS",
+      "L | R",
+      "CPS: L"
+     ]
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "keystrokes",
+   "name": "Keystrokes",
+   "category": "pvp",
+   "description": "WASD, mouse buttons, spacebar and sprint with real-time press animations.",
+   "hud": {
+    "x": 0.01,
+    "y": 0.3,
+    "w": 62,
+    "h": 82
+   },
+   "settings": [
+    {
+     "id": "mouse",
+     "name": "Mouse buttons",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "mouseCps",
+     "name": "CPS on mouse buttons",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "space",
+     "name": "Spacebar",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "sprint",
+     "name": "Sprint indicator",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "layout",
+     "name": "Layout",
+     "type": "enum",
+     "default": "classic",
+     "options": [
+      "classic",
+      "compact",
+      "wide"
+     ]
+    },
+    {
+     "id": "pressedColor",
+     "name": "Pressed color",
+     "type": "color",
+     "default": "#CC65CFFF"
+    },
+    {
+     "id": "pressedText",
+     "name": "Pressed text color",
+     "type": "color",
+     "default": "#FF090B10"
+    },
+    {
+     "id": "fadeMs",
+     "name": "Fade time (ms)",
+     "type": "number",
+     "default": 120,
+     "min": 0,
+     "max": 400,
+     "step": 10
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "combo-counter",
+   "name": "Combo Counter",
+   "category": "pvp",
+   "description": "Consecutive hits you landed without being hit back.",
+   "hud": {
+    "x": 0.5,
+    "y": 0.62,
+    "w": 56,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "animate",
+     "name": "Pop animation",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "resetSeconds",
+     "name": "Reset after (s)",
+     "type": "number",
+     "default": 3,
+     "min": 1,
+     "max": 10,
+     "step": 0.5
+    },
+    {
+     "id": "hideAtZero",
+     "name": "Hide when no combo",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "format",
+     "name": "Format",
+     "type": "enum",
+     "default": "{n} Combo",
+     "options": [
+      "{n} Combo",
+      "Combo: {n}",
+      "{n}x"
+     ]
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "reach-display",
+   "name": "Reach Display",
+   "category": "pvp",
+   "description": "Distance of your last hit. Informational only - reach itself is never changed.",
+   "hud": {
+    "x": 0.5,
+    "y": 0.68,
+    "w": 58,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "format",
+     "name": "Format",
+     "type": "enum",
+     "default": "{d} blocks",
+     "options": [
+      "{d} blocks",
+      "Reach: {d}",
+      "{d}m"
+     ]
+    },
+    {
+     "id": "decimals",
+     "name": "Decimals",
+     "type": "number",
+     "default": 2,
+     "min": 0,
+     "max": 3,
+     "step": 1
+    },
+    {
+     "id": "holdSeconds",
+     "name": "Show for (s)",
+     "type": "number",
+     "default": 4,
+     "min": 1,
+     "max": 15,
+     "step": 1
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "armor-status",
+   "name": "Armor Status",
+   "category": "pvp",
+   "description": "Armor and held item icons with durability.",
+   "hud": {
+    "x": 0.99,
+    "y": 0.6,
+    "w": 70,
+    "h": 84
+   },
+   "settings": [
+    {
+     "id": "layout",
+     "name": "Layout",
+     "type": "enum",
+     "default": "vertical",
+     "options": [
+      "vertical",
+      "horizontal"
+     ]
+    },
+    {
+     "id": "durability",
+     "name": "Durability",
+     "type": "enum",
+     "default": "value",
+     "options": [
+      "value",
+      "percent",
+      "bar",
+      "none"
+     ]
+    },
+    {
+     "id": "names",
+     "name": "Item names",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "heldItems",
+     "name": "Held items",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "durabilityColors",
+     "name": "Color by durability",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "potion-effects",
+   "name": "Potion Effects",
+   "category": "pvp",
+   "description": "Active effects with icon, level and remaining time. Can hide the vanilla icons.",
+   "hud": {
+    "x": 0.99,
+    "y": 0.2,
+    "w": 96,
+    "h": 44
+   },
+   "settings": [
+    {
+     "id": "icons",
+     "name": "Icons",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "names",
+     "name": "Effect names",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "order",
+     "name": "Order",
+     "type": "enum",
+     "default": "duration",
+     "options": [
+      "duration",
+      "name",
+      "applied"
+     ]
+    },
+    {
+     "id": "hideVanilla",
+     "name": "Hide vanilla effect icons",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "blink",
+     "name": "Blink when expiring",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "target-hud",
+   "name": "Target HUD",
+   "category": "pvp",
+   "description": "Name, health, armor and distance of the entity you are fighting.",
+   "hud": {
+    "x": 0.62,
+    "y": 0.55,
+    "w": 124,
+    "h": 40
+   },
+   "settings": [
+    {
+     "id": "animateBar",
+     "name": "Animated health bar",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "showArmor",
+     "name": "Armor",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "showDistance",
+     "name": "Distance",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "showHead",
+     "name": "Player head",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "barColor",
+     "name": "Health color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "barLowColor",
+     "name": "Low health color",
+     "type": "color",
+     "default": "#FFFF5C7A"
+    },
+    {
+     "id": "holdSeconds",
+     "name": "Keep after last hit (s)",
+     "type": "number",
+     "default": 4,
+     "min": 1,
+     "max": 15,
+     "step": 1
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "block-counter",
+   "name": "Block Counter",
+   "category": "pvp",
+   "description": "Blocks left in your hand and inventory - built for bridging.",
+   "hud": {
+    "x": 0.5,
+    "y": 0.74,
+    "w": 54,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "count",
+     "name": "Count",
+     "type": "enum",
+     "default": "held type",
+     "options": [
+      "held type",
+      "all blocks"
+     ]
+    },
+    {
+     "id": "format",
+     "name": "Format",
+     "type": "enum",
+     "default": "{n} blocks",
+     "options": [
+      "{n} blocks",
+      "Blocks: {n}",
+      "{n}"
+     ]
+    },
+    {
+     "id": "icon",
+     "name": "Item icon",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "warnBelow",
+     "name": "Warn below",
+     "type": "number",
+     "default": 16,
+     "min": 0,
+     "max": 64,
+     "step": 1
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "kill-counter",
+   "name": "Kill Counter",
+   "category": "pvp",
+   "description": "Kills this session, detected from your final hits.",
+   "hud": {
+    "x": 0.01,
+    "y": 0.2,
+    "w": 52,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "format",
+     "name": "Format",
+     "type": "enum",
+     "default": "Kills: {n}",
+     "options": [
+      "Kills: {n}",
+      "{n} Kills",
+      "{n}"
+     ]
+    },
+    {
+     "id": "playersOnly",
+     "name": "Players only",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "arrow-counter",
+   "name": "Arrow Counter",
+   "category": "pvp",
+   "description": "Arrows in your inventory.",
+   "hud": {
+    "x": 0.4,
+    "y": 0.92,
+    "w": 40,
+    "h": 18
+   },
+   "settings": [
+    {
+     "id": "icon",
+     "name": "Item icon",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "onlyWithBow",
+     "name": "Only while holding a bow",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "totem-counter",
+   "name": "Totem Counter",
+   "category": "pvp",
+   "description": "Totems of Undying in your inventory.",
+   "hud": {
+    "x": 0.34,
+    "y": 0.92,
+    "w": 40,
+    "h": 18
+   },
+   "settings": [
+    {
+     "id": "icon",
+     "name": "Item icon",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "hideAtZero",
+     "name": "Hide at zero",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "firework-counter",
+   "name": "Firework Counter",
+   "category": "pvp",
+   "description": "Firework rockets in your inventory.",
+   "hud": {
+    "x": 0.28,
+    "y": 0.92,
+    "w": 40,
+    "h": 18
+   },
+   "settings": [
+    {
+     "id": "icon",
+     "name": "Item icon",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "onlyWithElytra",
+     "name": "Only while wearing an elytra",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "inventory-hud",
+   "name": "Inventory Status",
+   "category": "pvp",
+   "description": "Your main inventory on screen at all times.",
+   "hud": {
+    "x": 0.99,
+    "y": 0.95,
+    "w": 166,
+    "h": 58
+   },
+   "settings": [
+    {
+     "id": "hideEmpty",
+     "name": "Hide when empty",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "slotAlpha",
+     "name": "Slot opacity",
+     "type": "number",
+     "default": 0.35,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "session-stats",
+   "name": "Session Statistics",
+   "category": "pvp",
+   "description": "Kills, hits, best combo, average reach and playtime for this session.",
+   "hud": {
+    "x": 0.01,
+    "y": 0.55,
+    "w": 96,
+    "h": 62
+   },
+   "settings": [
+    {
+     "id": "kills",
+     "name": "Kills",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "hits",
+     "name": "Hits landed",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bestCombo",
+     "name": "Best combo",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "avgReach",
+     "name": "Average reach",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "time",
+     "name": "Session time",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "hit-color",
+   "name": "Hit Color",
+   "category": "pvp",
+   "description": "Recolors the damage tint entities flash with when they are hurt.",
+   "settings": [
+    {
+     "id": "color",
+     "name": "Tint color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "opacity",
+     "name": "Opacity",
+     "type": "number",
+     "default": 0.45,
+     "min": 0.05,
+     "max": 1,
+     "step": 0.05
+    }
+   ]
+  },
+  {
+   "id": "hit-sound",
+   "name": "Hit Sound",
+   "category": "pvp",
+   "description": "Plays an extra sound when your hit lands.",
+   "settings": [
+    {
+     "id": "sound",
+     "name": "Sound",
+     "type": "enum",
+     "default": "orb",
+     "options": [
+      "orb",
+      "ding",
+      "pop",
+      "bell",
+      "click",
+      "crit",
+      "anvil"
+     ]
+    },
+    {
+     "id": "volume",
+     "name": "Volume",
+     "type": "number",
+     "default": 0.8,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "pitch",
+     "name": "Pitch",
+     "type": "number",
+     "default": 1,
+     "min": 0.5,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "critPitch",
+     "name": "Higher pitch on crits",
+     "type": "bool",
+     "default": true
+    }
+   ]
+  },
+  {
+   "id": "crosshair",
+   "name": "Crosshair Customizer",
+   "category": "pvp",
+   "description": "Replaces the vanilla crosshair with a fully configurable one.",
+   "settings": [
+    {
+     "id": "shape",
+     "name": "Shape",
+     "type": "enum",
+     "default": "cross",
+     "options": [
+      "cross",
+      "dot",
+      "circle",
+      "square",
+      "plus-dot",
+      "t-shape",
+      "chevron",
+      "custom"
+     ]
+    },
+    {
+     "id": "pattern",
+     "name": "Custom crosshair (shape: custom)",
+     "type": "pixels",
+     "default": "000000000000000/000000000000000/000000010000000/000000010000000/000000010000000/000000000000000/000000000000000/001110000011100/000000000000000/000000000000000/000000010000000/000000010000000/000000010000000/000000000000000/000000000000000"
+    },
+    {
+     "id": "pixelSize",
+     "name": "Custom pixel size",
+     "type": "number",
+     "default": 2,
+     "min": 1,
+     "max": 6,
+     "step": 1
+    },
+    {
+     "id": "size",
+     "name": "Size",
+     "type": "number",
+     "default": 5,
+     "min": 1,
+     "max": 20,
+     "step": 1
+    },
+    {
+     "id": "thickness",
+     "name": "Thickness",
+     "type": "number",
+     "default": 1,
+     "min": 1,
+     "max": 6,
+     "step": 1
+    },
+    {
+     "id": "gap",
+     "name": "Gap",
+     "type": "number",
+     "default": 2,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    },
+    {
+     "id": "color",
+     "name": "Color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "outline",
+     "name": "Outline",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "outlineColor",
+     "name": "Outline color",
+     "type": "color",
+     "default": "#C0000000"
+    },
+    {
+     "id": "dot",
+     "name": "Center dot",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "dynamic",
+     "name": "Expand while moving",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "hitFlash",
+     "name": "Flash on hit",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "entityColor",
+     "name": "Color on entity",
+     "type": "color",
+     "default": "#FFFF5C7A"
+    },
+    {
+     "id": "highlightEntity",
+     "name": "Change color on entity",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "hideInThirdPerson",
+     "name": "Hide in third person",
+     "type": "bool",
+     "default": true
+    }
+   ]
+  },
+  {
+   "id": "hit-particles",
+   "name": "Hit Particles",
+   "category": "visuals",
+   "description": "Bursts of custom particles where your hits land.",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Effect style",
+     "type": "enum",
+     "default": "burst",
+     "options": [
+      "burst",
+      "fountain",
+      "spiral",
+      "shockwave",
+      "confetti"
+     ]
+    },
+    {
+     "id": "shape",
+     "name": "Particle shape",
+     "type": "enum",
+     "default": "circle",
+     "options": [
+      "circle",
+      "square",
+      "star",
+      "spark",
+      "ring",
+      "heart"
+     ]
+    },
+    {
+     "id": "color1",
+     "name": "Primary color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "color2",
+     "name": "Secondary color",
+     "type": "color",
+     "default": "#FF8A9FFF"
+    },
+    {
+     "id": "amount",
+     "name": "Particle amount",
+     "type": "number",
+     "default": 18,
+     "min": 2,
+     "max": 80,
+     "step": 1
+    },
+    {
+     "id": "size",
+     "name": "Particle size",
+     "type": "number",
+     "default": 1,
+     "min": 0.3,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "speed",
+     "name": "Animation speed",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "duration",
+     "name": "Duration (s)",
+     "type": "number",
+     "default": 0.7,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "opacity",
+     "name": "Opacity",
+     "type": "number",
+     "default": 1,
+     "min": 0.1,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "glow",
+     "name": "Glow intensity",
+     "type": "number",
+     "default": 0.6,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "fade",
+     "name": "Smooth fade",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "vanillaCrit",
+     "name": "Extra vanilla crit particles",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "vanillaMultiplier",
+     "name": "Vanilla particle multiplier",
+     "type": "number",
+     "default": 2,
+     "min": 1,
+     "max": 8,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "crit-effects",
+   "name": "Critical Effects",
+   "category": "visuals",
+   "description": "A stronger effect when you land a critical hit.",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Effect style",
+     "type": "enum",
+     "default": "shockwave",
+     "options": [
+      "burst",
+      "fountain",
+      "spiral",
+      "shockwave",
+      "confetti"
+     ]
+    },
+    {
+     "id": "shape",
+     "name": "Particle shape",
+     "type": "enum",
+     "default": "star",
+     "options": [
+      "circle",
+      "square",
+      "star",
+      "spark",
+      "ring",
+      "heart"
+     ]
+    },
+    {
+     "id": "color1",
+     "name": "Primary color",
+     "type": "color",
+     "default": "#FFFFD166"
+    },
+    {
+     "id": "color2",
+     "name": "Secondary color",
+     "type": "color",
+     "default": "#FFFF5C7A"
+    },
+    {
+     "id": "amount",
+     "name": "Particle amount",
+     "type": "number",
+     "default": 18,
+     "min": 2,
+     "max": 80,
+     "step": 1
+    },
+    {
+     "id": "size",
+     "name": "Particle size",
+     "type": "number",
+     "default": 1,
+     "min": 0.3,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "speed",
+     "name": "Animation speed",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "duration",
+     "name": "Duration (s)",
+     "type": "number",
+     "default": 0.7,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "opacity",
+     "name": "Opacity",
+     "type": "number",
+     "default": 1,
+     "min": 0.1,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "glow",
+     "name": "Glow intensity",
+     "type": "number",
+     "default": 0.6,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "fade",
+     "name": "Smooth fade",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "screenFlash",
+     "name": "Screen flash",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "flashColor",
+     "name": "Flash color",
+     "type": "color",
+     "default": "#40FFD166"
+    }
+   ]
+  },
+  {
+   "id": "kill-effects",
+   "name": "Kill Effects",
+   "category": "visuals",
+   "description": "Particle explosion, expanding rings and a sound when you get a kill.",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Effect style",
+     "type": "enum",
+     "default": "nova",
+     "options": [
+      "nova",
+      "rings",
+      "burst",
+      "spiral",
+      "confetti",
+      "lightning",
+      "vortex",
+      "blackhole",
+      "firework",
+      "shatter",
+      "galaxy",
+      "pillar",
+      "soul"
+     ]
+    },
+    {
+     "id": "shape",
+     "name": "Particle shape",
+     "type": "enum",
+     "default": "star",
+     "options": [
+      "circle",
+      "square",
+      "star",
+      "spark",
+      "ring",
+      "heart"
+     ]
+    },
+    {
+     "id": "color1",
+     "name": "Primary color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "color2",
+     "name": "Secondary color",
+     "type": "color",
+     "default": "#FF8A9FFF"
+    },
+    {
+     "id": "amount",
+     "name": "Particle amount",
+     "type": "number",
+     "default": 48,
+     "min": 2,
+     "max": 80,
+     "step": 1
+    },
+    {
+     "id": "size",
+     "name": "Particle size",
+     "type": "number",
+     "default": 1,
+     "min": 0.3,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "speed",
+     "name": "Animation speed",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "duration",
+     "name": "Duration (s)",
+     "type": "number",
+     "default": 1.4,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "opacity",
+     "name": "Opacity",
+     "type": "number",
+     "default": 1,
+     "min": 0.1,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "glow",
+     "name": "Glow intensity",
+     "type": "number",
+     "default": 0.6,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "fade",
+     "name": "Smooth fade",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "rings",
+     "name": "Ring count",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 6,
+     "step": 1
+    },
+    {
+     "id": "screenAnimation",
+     "name": "Screen animation",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "sound",
+     "name": "Sound",
+     "type": "enum",
+     "default": "levelup",
+     "options": [
+      "none",
+      "levelup",
+      "thunder",
+      "bell",
+      "firework",
+      "wither",
+      "explosion",
+      "chime",
+      "beacon",
+      "trident"
+     ]
+    },
+    {
+     "id": "volume",
+     "name": "Sound volume",
+     "type": "number",
+     "default": 0.7,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    }
+   ]
+  },
+  {
+   "id": "damage-indicators",
+   "name": "Damage Indicators",
+   "category": "visuals",
+   "description": "Floating damage numbers above the entities you hit.",
+   "settings": [
+    {
+     "id": "color",
+     "name": "Color",
+     "type": "color",
+     "default": "#FFFF5C7A"
+    },
+    {
+     "id": "critColor",
+     "name": "Critical color",
+     "type": "color",
+     "default": "#FFFFD166"
+    },
+    {
+     "id": "scale",
+     "name": "Scale",
+     "type": "number",
+     "default": 1,
+     "min": 0.5,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "duration",
+     "name": "Duration (s)",
+     "type": "number",
+     "default": 1,
+     "min": 0.3,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "motion",
+     "name": "Motion",
+     "type": "enum",
+     "default": "rise",
+     "options": [
+      "rise",
+      "arc",
+      "static"
+     ]
+    },
+    {
+     "id": "hearts",
+     "name": "Show as hearts",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "allEntities",
+     "name": "All nearby entities",
+     "type": "bool",
+     "default": false
+    }
+   ]
+  },
+  {
+   "id": "projectile-trails",
+   "name": "Projectile Trails",
+   "category": "visuals",
+   "description": "Glowing trails behind arrows, pearls, tridents and other projectiles.",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Trail style",
+     "type": "enum",
+     "default": "ribbon",
+     "options": [
+      "ribbon",
+      "sparkle",
+      "comet",
+      "helix"
+     ]
+    },
+    {
+     "id": "shape",
+     "name": "Particle shape",
+     "type": "enum",
+     "default": "circle",
+     "options": [
+      "circle",
+      "square",
+      "star",
+      "spark",
+      "ring",
+      "heart"
+     ]
+    },
+    {
+     "id": "color1",
+     "name": "Primary color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "color2",
+     "name": "Secondary color",
+     "type": "color",
+     "default": "#FF8A9FFF"
+    },
+    {
+     "id": "size",
+     "name": "Particle size",
+     "type": "number",
+     "default": 1,
+     "min": 0.3,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "speed",
+     "name": "Animation speed",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "duration",
+     "name": "Duration (s)",
+     "type": "number",
+     "default": 0.7,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "opacity",
+     "name": "Opacity",
+     "type": "number",
+     "default": 1,
+     "min": 0.1,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "glow",
+     "name": "Glow intensity",
+     "type": "number",
+     "default": 0.6,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "fade",
+     "name": "Smooth fade",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "density",
+     "name": "Trail density",
+     "type": "number",
+     "default": 3,
+     "min": 1,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "ownOnly",
+     "name": "Only my projectiles",
+     "type": "bool",
+     "default": false
+    }
+   ]
+  },
+  {
+   "id": "movement-trail",
+   "name": "Movement Effects",
+   "category": "visuals",
+   "description": "A light particle trail at your feet while sprinting (visible in third person).",
+   "settings": [
+    {
+     "id": "shape",
+     "name": "Particle shape",
+     "type": "enum",
+     "default": "circle",
+     "options": [
+      "circle",
+      "square",
+      "star",
+      "spark",
+      "ring",
+      "heart"
+     ]
+    },
+    {
+     "id": "color1",
+     "name": "Primary color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "color2",
+     "name": "Secondary color",
+     "type": "color",
+     "default": "#FF8A9FFF"
+    },
+    {
+     "id": "size",
+     "name": "Particle size",
+     "type": "number",
+     "default": 1,
+     "min": 0.3,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "speed",
+     "name": "Animation speed",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "duration",
+     "name": "Duration (s)",
+     "type": "number",
+     "default": 0.7,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "opacity",
+     "name": "Opacity",
+     "type": "number",
+     "default": 1,
+     "min": 0.1,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "glow",
+     "name": "Glow intensity",
+     "type": "number",
+     "default": 0.6,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "fade",
+     "name": "Smooth fade",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "density",
+     "name": "Density",
+     "type": "number",
+     "default": 2,
+     "min": 1,
+     "max": 6,
+     "step": 1
+    },
+    {
+     "id": "sprintOnly",
+     "name": "Only while sprinting",
+     "type": "bool",
+     "default": true
+    }
+   ]
+  },
+  {
+   "id": "block-particles",
+   "name": "Block Break Particles",
+   "category": "visuals",
+   "description": "A colored burst when you break a block.",
+   "settings": [
+    {
+     "id": "shape",
+     "name": "Particle shape",
+     "type": "enum",
+     "default": "square",
+     "options": [
+      "circle",
+      "square",
+      "star",
+      "spark",
+      "ring",
+      "heart"
+     ]
+    },
+    {
+     "id": "color1",
+     "name": "Primary color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "color2",
+     "name": "Secondary color",
+     "type": "color",
+     "default": "#FF8A9FFF"
+    },
+    {
+     "id": "amount",
+     "name": "Particle amount",
+     "type": "number",
+     "default": 18,
+     "min": 2,
+     "max": 80,
+     "step": 1
+    },
+    {
+     "id": "size",
+     "name": "Particle size",
+     "type": "number",
+     "default": 1,
+     "min": 0.3,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "speed",
+     "name": "Animation speed",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "duration",
+     "name": "Duration (s)",
+     "type": "number",
+     "default": 0.7,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "opacity",
+     "name": "Opacity",
+     "type": "number",
+     "default": 1,
+     "min": 0.1,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "glow",
+     "name": "Glow intensity",
+     "type": "number",
+     "default": 0.6,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "fade",
+     "name": "Smooth fade",
+     "type": "bool",
+     "default": true
+    }
+   ]
+  },
+  {
+   "id": "camera-effects",
+   "name": "Camera Effects",
+   "category": "visuals",
+   "description": "Screen-space effects: hit vignette, low-health pulse and a kill flash. Visual only.",
+   "settings": [
+    {
+     "id": "hitVignette",
+     "name": "Hit vignette",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "hitColor",
+     "name": "Hit vignette color",
+     "type": "color",
+     "default": "#3065CFFF"
+    },
+    {
+     "id": "hurtVignette",
+     "name": "Damage vignette",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "hurtColor",
+     "name": "Damage color",
+     "type": "color",
+     "default": "#50FF5C7A"
+    },
+    {
+     "id": "lowHealthPulse",
+     "name": "Low health pulse",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "lowHealthAt",
+     "name": "Low health at (hearts)",
+     "type": "number",
+     "default": 3,
+     "min": 1,
+     "max": 10,
+     "step": 1
+    },
+    {
+     "id": "cinematicBars",
+     "name": "Cinematic bars",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "barSize",
+     "name": "Bar size",
+     "type": "number",
+     "default": 0.1,
+     "min": 0.02,
+     "max": 0.25,
+     "step": 0.01
+    },
+    {
+     "id": "intensity",
+     "name": "Intensity",
+     "type": "number",
+     "default": 1,
+     "min": 0.1,
+     "max": 2,
+     "step": 0.1
+    }
+   ]
+  },
+  {
+   "id": "fullbright",
+   "name": "Fullbright",
+   "category": "visuals",
+   "description": "Raises brightness beyond the vanilla limit so caves and nights stay visible.",
+   "settings": [
+    {
+     "id": "brightness",
+     "name": "Brightness",
+     "type": "number",
+     "default": 10,
+     "min": 1,
+     "max": 15,
+     "step": 0.5
+    }
+   ]
+  },
+  {
+   "id": "dynamic-fov",
+   "name": "Dynamic FOV",
+   "category": "visuals",
+   "description": "Controls how strongly speed, sprinting and bows change your field of view.",
+   "settings": [
+    {
+     "id": "strength",
+     "name": "FOV effect strength",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    }
+   ]
+  },
+  {
+   "id": "scoreboard",
+   "name": "Scoreboard Customizer",
+   "category": "visuals",
+   "description": "Hide, scale or move the sidebar scoreboard.",
+   "settings": [
+    {
+     "id": "hide",
+     "name": "Hide scoreboard",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "scale",
+     "name": "Scale",
+     "type": "number",
+     "default": 1,
+     "min": 0.5,
+     "max": 1.5,
+     "step": 0.05
+    },
+    {
+     "id": "offsetX",
+     "name": "Offset X",
+     "type": "number",
+     "default": 0,
+     "min": -300,
+     "max": 300,
+     "step": 1
+    },
+    {
+     "id": "offsetY",
+     "name": "Offset Y",
+     "type": "number",
+     "default": 0,
+     "min": -300,
+     "max": 300,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "boss-bar",
+   "name": "Boss Bar Customizer",
+   "category": "visuals",
+   "description": "Hide, scale or move boss bars.",
+   "settings": [
+    {
+     "id": "hide",
+     "name": "Hide boss bars",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "scale",
+     "name": "Scale",
+     "type": "number",
+     "default": 1,
+     "min": 0.5,
+     "max": 1.5,
+     "step": 0.05
+    },
+    {
+     "id": "offsetY",
+     "name": "Offset Y",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 300,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "particle-customizer",
+   "name": "Particle Customizer",
+   "category": "visuals",
+   "description": "Global control over Air Client particles: density, size and performance mode.",
+   "settings": [
+    {
+     "id": "density",
+     "name": "Global density",
+     "type": "number",
+     "default": 1,
+     "min": 0.1,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "sizeScale",
+     "name": "Global size",
+     "type": "number",
+     "default": 1,
+     "min": 0.3,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "maxParticles",
+     "name": "Particle limit",
+     "type": "number",
+     "default": 1200,
+     "min": 100,
+     "max": 4000,
+     "step": 50
+    },
+    {
+     "id": "performanceMode",
+     "name": "Performance mode (no glow)",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "occlusion",
+     "name": "Hide behind blocks",
+     "type": "bool",
+     "default": true
+    }
+   ]
+  },
+  {
+   "id": "zoom",
+   "name": "Zoom",
+   "category": "visuals",
+   "description": "Hold the key to zoom in. Scroll while zooming to change the level.",
+   "settings": [
+    {
+     "id": "factor",
+     "name": "Zoom level",
+     "type": "number",
+     "default": 4,
+     "min": 1.5,
+     "max": 12,
+     "step": 0.5
+    },
+    {
+     "id": "smooth",
+     "name": "Smooth zoom animation",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "scroll",
+     "name": "Scroll to adjust",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "cinematic",
+     "name": "Cinematic camera while zooming",
+     "type": "bool",
+     "default": false
+    }
+   ],
+   "defaultKey": 67,
+   "holdKey": true,
+   "defaultEnabled": true
+  },
+  {
+   "id": "freelook",
+   "name": "Freelook",
+   "category": "visuals",
+   "description": "Hold the key to look around in third person without turning your character. Some servers do not allow this - check their rules.",
+   "settings": [
+    {
+     "id": "invertPitch",
+     "name": "Invert vertical",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "distance",
+     "name": "Camera distance",
+     "type": "number",
+     "default": 4,
+     "min": 2,
+     "max": 8,
+     "step": 0.5
+    }
+   ],
+   "defaultKey": 342,
+   "holdKey": true,
+   "defaultEnabled": true
+  },
+  {
+   "id": "motion-blur",
+   "name": "Motion Blur",
+   "category": "visuals",
+   "description": "Blends each frame with the previous ones for smooth motion trails.",
+   "settings": [
+    {
+     "id": "strength",
+     "name": "Strength",
+     "type": "number",
+     "default": 3,
+     "min": 1,
+     "max": 5,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "atmosphere",
+   "name": "Atmosphere",
+   "category": "visuals",
+   "description": "Ambient particles and a color mood around you: snow, rain, fireflies, ash, petals or stardust.",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Particles",
+     "type": "enum",
+     "default": "fireflies",
+     "options": [
+      "none",
+      "snow",
+      "rain",
+      "fireflies",
+      "ash",
+      "petals",
+      "stardust"
+     ]
+    },
+    {
+     "id": "density",
+     "name": "Density",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "color1",
+     "name": "Primary color",
+     "type": "color",
+     "default": "#FFC7A6FF"
+    },
+    {
+     "id": "color2",
+     "name": "Secondary color",
+     "type": "color",
+     "default": "#FF7B4DFF"
+    },
+    {
+     "id": "size",
+     "name": "Particle size",
+     "type": "number",
+     "default": 1,
+     "min": 0.4,
+     "max": 2.5,
+     "step": 0.1
+    },
+    {
+     "id": "glow",
+     "name": "Glow",
+     "type": "number",
+     "default": 0.7,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "skyOnly",
+     "name": "Only under open sky",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "tint",
+     "name": "Color mood",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "tintColor",
+     "name": "Mood color",
+     "type": "color",
+     "default": "#FF7B4DFF"
+    },
+    {
+     "id": "tintStrength",
+     "name": "Mood strength",
+     "type": "number",
+     "default": 0.14,
+     "min": 0,
+     "max": 0.5,
+     "step": 0.01
+    },
+    {
+     "id": "vignette",
+     "name": "Vignette",
+     "type": "bool",
+     "default": true
+    }
+   ]
+  },
+  {
+   "id": "shaders",
+   "name": "Air Shaders",
+   "category": "visuals",
+   "description": "A full shader pipeline for the world: animated shader sky, mirror reflections on wet ground, bloom and color grading. Pick a look or build your own.",
+   "settings": [
+    {
+     "id": "look",
+     "name": "Look",
+     "type": "enum",
+     "default": "ember",
+     "options": [
+      "ember",
+      "neon",
+      "void",
+      "frost",
+      "custom"
+     ]
+    },
+    {
+     "id": "strength",
+     "name": "Look strength",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 1.5,
+     "step": 0.05
+    },
+    {
+     "id": "reflections",
+     "name": "Ground reflections",
+     "type": "enum",
+     "default": "always",
+     "options": [
+      "off",
+      "rain",
+      "always"
+     ]
+    },
+    {
+     "id": "reflectionStrength",
+     "name": "Reflection strength",
+     "type": "number",
+     "default": 1,
+     "min": 0.1,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "ripples",
+     "name": "Rain ripples",
+     "type": "number",
+     "default": 0.6,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "bloom",
+     "name": "Bloom",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bloomRadius",
+     "name": "Bloom radius",
+     "type": "number",
+     "default": 0.6,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "brightness",
+     "name": "Brightness",
+     "type": "number",
+     "default": 1,
+     "min": 0.5,
+     "max": 1.5,
+     "step": 0.05
+    },
+    {
+     "id": "grain",
+     "name": "Film grain",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "sky",
+     "name": "Custom look: sky (northern, starfall, storm and blackhole replace the whole sky)",
+     "type": "enum",
+     "default": "energy",
+     "options": [
+      "none",
+      "energy",
+      "aurora",
+      "nebula",
+      "northern",
+      "starfall",
+      "storm",
+      "blackhole"
+     ]
+    },
+    {
+     "id": "skyIntensity",
+     "name": "Custom look: sky intensity",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 1.5,
+     "step": 0.05
+    },
+    {
+     "id": "skyColor1",
+     "name": "Custom look: sky color 1",
+     "type": "color",
+     "default": "#FFFF8A1A"
+    },
+    {
+     "id": "skyColor2",
+     "name": "Custom look: sky color 2",
+     "type": "color",
+     "default": "#FF7A2A05"
+    },
+    {
+     "id": "bloomIntensity",
+     "name": "Custom look: bloom intensity",
+     "type": "number",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "bloomThreshold",
+     "name": "Custom look: bloom threshold",
+     "type": "number",
+     "default": 0.6,
+     "min": 0.1,
+     "max": 0.95,
+     "step": 0.05
+    },
+    {
+     "id": "saturation",
+     "name": "Custom look: saturation",
+     "type": "number",
+     "default": 1.2,
+     "min": 0,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "contrast",
+     "name": "Custom look: contrast",
+     "type": "number",
+     "default": 1.1,
+     "min": 0.5,
+     "max": 1.5,
+     "step": 0.05
+    },
+    {
+     "id": "tint",
+     "name": "Custom look: color mood",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "tintColor",
+     "name": "Custom look: mood color",
+     "type": "color",
+     "default": "#FFFFB070"
+    },
+    {
+     "id": "tintStrength",
+     "name": "Custom look: mood strength",
+     "type": "number",
+     "default": 0.3,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "vignette",
+     "name": "Custom look: vignette",
+     "type": "number",
+     "default": 0.35,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "chromatic",
+     "name": "Custom look: chromatic aberration",
+     "type": "number",
+     "default": 0.1,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "defaultEnabled": true
+  },
+  {
+   "id": "knife",
+   "name": "Knives",
+   "category": "visuals",
+   "description": "Shows every sword as a knife: butterfly, karambit or bayonet, with skin finishes. The butterfly knife is built from a blade and two handles that swing separately. The key plays a knife trick in first person, and hits have their own animations (slash, stab, chop, double, backstab). Your own knife, its tricks and its hit animations also show in third person. Changing model or finish reloads resources once.",
+   "settings": [
+    {
+     "id": "model",
+     "name": "Knife",
+     "type": "enum",
+     "default": "butterfly",
+     "options": [
+      "butterfly",
+      "karambit",
+      "bayonet"
+     ]
+    },
+    {
+     "id": "finish",
+     "name": "Finish",
+     "type": "enum",
+     "default": "marble",
+     "options": [
+      "material",
+      "marble",
+      "fade",
+      "doppler",
+      "tiger",
+      "crimson",
+      "damascus",
+      "chrome",
+      "carbon",
+      "night"
+     ]
+    },
+    {
+     "id": "trick",
+     "name": "Trick on key",
+     "type": "enum",
+     "default": "cycle",
+     "options": [
+      "cycle",
+      "flick",
+      "fan",
+      "spin",
+      "flip",
+      "twirl",
+      "inspect"
+     ]
+    },
+    {
+     "id": "openOnEquip",
+     "name": "Draw animation (flick open, spin in or toss)",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "idleSway",
+     "name": "Gentle sway while held",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "hitAnimation",
+     "name": "Hit animation",
+     "type": "enum",
+     "default": "slash",
+     "options": [
+      "vanilla",
+      "slash",
+      "stab",
+      "chop",
+      "double",
+      "backstab",
+      "cycle"
+     ]
+    },
+    {
+     "id": "backstabBehind",
+     "name": "Backstab when you hit from behind",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "hitSpeed",
+     "name": "Hit animation speed",
+     "type": "number",
+     "default": 1,
+     "min": 0.5,
+     "max": 2,
+     "step": 0.1
+    },
+    {
+     "id": "trickOnKill",
+     "name": "Flip on kill",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "defaultKey": 71,
+   "holdKey": true
+  },
+  {
+   "id": "glass-player",
+   "name": "Glass Player",
+   "category": "visuals",
+   "description": "Turns players into reflective glass: see-through bodies with bright edges and highlights that follow the light. Armor, items and capes stay as they are.",
+   "settings": [
+    {
+     "id": "players",
+     "name": "Applies to",
+     "type": "enum",
+     "default": "everyone",
+     "options": [
+      "self",
+      "everyone"
+     ]
+    },
+    {
+     "id": "tint",
+     "name": "Glass tint",
+     "type": "color",
+     "default": "#FFBFE9FF"
+    },
+    {
+     "id": "opacity",
+     "name": "Opacity",
+     "type": "number",
+     "default": 0.55,
+     "min": 0.15,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "hands",
+     "name": "First-person hand",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "hitboxes",
+   "name": "Hitboxes",
+   "category": "visuals",
+   "description": "Glowing hitboxes in the Air Client look: corner brackets, a full box or rings, flashing when the entity is hit. Only for entities you can see - nothing is drawn through walls.",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Style",
+     "type": "enum",
+     "default": "corners",
+     "options": [
+      "corners",
+      "box",
+      "ring"
+     ]
+    },
+    {
+     "id": "targets",
+     "name": "Show on",
+     "type": "enum",
+     "default": "players",
+     "options": [
+      "players",
+      "all",
+      "target"
+     ]
+    },
+    {
+     "id": "color",
+     "name": "Color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "hurtColor",
+     "name": "Color when hit",
+     "type": "color",
+     "default": "#FFFF5C7A"
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "glow",
+     "name": "Glow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "width",
+     "name": "Line width",
+     "type": "number",
+     "default": 2,
+     "min": 1,
+     "max": 5,
+     "step": 0.5
+    },
+    {
+     "id": "range",
+     "name": "Range (blocks)",
+     "type": "number",
+     "default": 24,
+     "min": 6,
+     "max": 48,
+     "step": 2
+    },
+    {
+     "id": "self",
+     "name": "Own hitbox in third person",
+     "type": "bool",
+     "default": false
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "custom-sky",
+   "name": "Custom Sky",
+   "category": "visuals",
+   "description": "Replaces the moon with a ringed planet and the sun with a soft star. Toggling reloads resources once.",
+   "settings": []
+  },
+  {
+   "id": "block-outline",
+   "name": "Block Outlines",
+   "category": "visuals",
+   "description": "Custom outline for the block you are looking at.",
+   "settings": [
+    {
+     "id": "color",
+     "name": "Outline color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "width",
+     "name": "Line width",
+     "type": "number",
+     "default": 2,
+     "min": 1,
+     "max": 6,
+     "step": 1
+    },
+    {
+     "id": "glow",
+     "name": "Glow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "hideVanilla",
+     "name": "Hide the vanilla outline",
+     "type": "bool",
+     "default": true
+    }
+   ]
+  },
+  {
+   "id": "fps",
+   "name": "FPS Counter",
+   "category": "hud",
+   "description": "Frames per second.",
+   "hud": {
+    "x": 0.01,
+    "y": 0.01,
+    "w": 44,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "format",
+     "name": "Format",
+     "type": "enum",
+     "default": "{n} FPS",
+     "options": [
+      "{n} FPS",
+      "FPS: {n}",
+      "{n}"
+     ]
+    },
+    {
+     "id": "colorByFps",
+     "name": "Color by frame rate",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "ping",
+   "name": "Ping Display",
+   "category": "hud",
+   "description": "Your latency to the current server.",
+   "hud": {
+    "x": 0.01,
+    "y": 0.045,
+    "w": 44,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "format",
+     "name": "Format",
+     "type": "enum",
+     "default": "{n} ms",
+     "options": [
+      "{n} ms",
+      "Ping: {n}",
+      "{n}"
+     ]
+    },
+    {
+     "id": "colorByPing",
+     "name": "Color by ping",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "coordinates",
+   "name": "Coordinates",
+   "category": "hud",
+   "description": "Your position, optionally with direction and biome.",
+   "hud": {
+    "x": 0.01,
+    "y": 0.08,
+    "w": 86,
+    "h": 40
+   },
+   "settings": [
+    {
+     "id": "layout",
+     "name": "Layout",
+     "type": "enum",
+     "default": "vertical",
+     "options": [
+      "vertical",
+      "horizontal"
+     ]
+    },
+    {
+     "id": "decimals",
+     "name": "Decimals",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 2,
+     "step": 1
+    },
+    {
+     "id": "direction",
+     "name": "Facing direction",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "biome",
+     "name": "Biome",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "nether",
+     "name": "Nether / Overworld coordinates",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "direction",
+   "name": "Direction HUD",
+   "category": "hud",
+   "description": "The direction you are facing.",
+   "hud": {
+    "x": 0.5,
+    "y": 0.02,
+    "w": 44,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "format",
+     "name": "Format",
+     "type": "enum",
+     "default": "full",
+     "options": [
+      "full",
+      "short",
+      "degrees"
+     ]
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "compass",
+   "name": "Compass",
+   "category": "hud",
+   "description": "A horizontal compass strip with cardinal markers.",
+   "hud": {
+    "x": 0.5,
+    "y": 0.01,
+    "w": 180,
+    "h": 18
+   },
+   "settings": [
+    {
+     "id": "width",
+     "name": "Width",
+     "type": "number",
+     "default": 180,
+     "min": 80,
+     "max": 400,
+     "step": 10
+    },
+    {
+     "id": "degrees",
+     "name": "Degree marks",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "clock",
+   "name": "Clock",
+   "category": "hud",
+   "description": "Real-world or in-game time.",
+   "hud": {
+    "x": 0.99,
+    "y": 0.01,
+    "w": 46,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "source",
+     "name": "Time",
+     "type": "enum",
+     "default": "real",
+     "options": [
+      "real",
+      "game"
+     ]
+    },
+    {
+     "id": "seconds",
+     "name": "Seconds",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "h24",
+     "name": "24-hour format",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "stopwatch",
+   "name": "Stopwatch",
+   "category": "hud",
+   "description": "A stopwatch. Its keybind starts/stops; hold sneak while pressing to reset.",
+   "hud": {
+    "x": 0.99,
+    "y": 0.045,
+    "w": 58,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "millis",
+     "name": "Milliseconds",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "playtime",
+   "name": "Playtime Counter",
+   "category": "hud",
+   "description": "How long this session has been running.",
+   "hud": {
+    "x": 0.99,
+    "y": 0.08,
+    "w": 70,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "format",
+     "name": "Format",
+     "type": "enum",
+     "default": "Playtime: {t}",
+     "options": [
+      "Playtime: {t}",
+      "{t}"
+     ]
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "memory",
+   "name": "Memory Display",
+   "category": "hud",
+   "description": "Java heap usage.",
+   "hud": {
+    "x": 0.99,
+    "y": 0.115,
+    "w": 86,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "format",
+     "name": "Format",
+     "type": "enum",
+     "default": "percent",
+     "options": [
+      "percent",
+      "used/max",
+      "both"
+     ]
+    },
+    {
+     "id": "bar",
+     "name": "Usage bar",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "biome",
+   "name": "Biome Display",
+   "category": "hud",
+   "description": "The biome you are standing in.",
+   "hud": {
+    "x": 0.01,
+    "y": 0.16,
+    "w": 80,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "label",
+     "name": "Label",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "world-info",
+   "name": "World Information",
+   "category": "hud",
+   "description": "Dimension, day, time of day and weather.",
+   "hud": {
+    "x": 0.01,
+    "y": 0.42,
+    "w": 92,
+    "h": 50
+   },
+   "settings": [
+    {
+     "id": "dimension",
+     "name": "Dimension",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "day",
+     "name": "Day",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "time",
+     "name": "Time of day",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "weather",
+     "name": "Weather",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "server-info",
+   "name": "Server Information",
+   "category": "hud",
+   "description": "Server address, player count and ping.",
+   "hud": {
+    "x": 0.99,
+    "y": 0.15,
+    "w": 110,
+    "h": 40
+   },
+   "settings": [
+    {
+     "id": "address",
+     "name": "Address",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "players",
+     "name": "Player count",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "ping",
+     "name": "Ping",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "durability",
+   "name": "Durability Display",
+   "category": "hud",
+   "description": "Durability of the item in your hand.",
+   "hud": {
+    "x": 0.6,
+    "y": 0.92,
+    "w": 70,
+    "h": 18
+   },
+   "settings": [
+    {
+     "id": "format",
+     "name": "Format",
+     "type": "enum",
+     "default": "value",
+     "options": [
+      "value",
+      "percent"
+     ]
+    },
+    {
+     "id": "icon",
+     "name": "Item icon",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "warnBelow",
+     "name": "Warn below (%)",
+     "type": "number",
+     "default": 10,
+     "min": 0,
+     "max": 50,
+     "step": 1
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "item-counter",
+   "name": "Item Counter",
+   "category": "hud",
+   "description": "How many of the held item you carry in total.",
+   "hud": {
+    "x": 0.66,
+    "y": 0.92,
+    "w": 40,
+    "h": 18
+   },
+   "settings": [
+    {
+     "id": "icon",
+     "name": "Item icon",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "custom-text",
+   "name": "Custom Text",
+   "category": "hud",
+   "description": "Your own text. Placeholders: {name} {fps} {ping} {x} {y} {z} {time} {server}.",
+   "hud": {
+    "x": 0.5,
+    "y": 0.1,
+    "w": 90,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "text",
+     "name": "Text",
+     "type": "text",
+     "default": "Air Client - {fps} FPS"
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "custom-image",
+   "name": "Custom Image",
+   "category": "hud",
+   "description": "Shows a PNG from config/airclient/images.",
+   "hud": {
+    "x": 0.9,
+    "y": 0.3,
+    "w": 64,
+    "h": 64
+   },
+   "settings": [
+    {
+     "id": "file",
+     "name": "File name",
+     "type": "text",
+     "default": "image.png"
+    },
+    {
+     "id": "width",
+     "name": "Width",
+     "type": "number",
+     "default": 64,
+     "min": 8,
+     "max": 512,
+     "step": 1
+    },
+    {
+     "id": "height",
+     "name": "Height",
+     "type": "number",
+     "default": 64,
+     "min": 8,
+     "max": 512,
+     "step": 1
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "watermark",
+   "name": "Watermark",
+   "category": "hud",
+   "description": "The Air Client mark.",
+   "hud": {
+    "x": 0.01,
+    "y": 0.99,
+    "w": 70,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "style",
+     "name": "Style",
+     "type": "enum",
+     "default": "logo",
+     "options": [
+      "logo",
+      "text",
+      "slogan"
+     ]
+    },
+    {
+     "id": "version",
+     "name": "Version",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "onlyInGuis",
+     "name": "Only in menus (chest, pause, inventory)",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "toggle-sprint",
+   "name": "Toggle Sprint",
+   "category": "hud",
+   "description": "One press of the sprint key keeps you sprinting until you press it again, and shows the state on the HUD.",
+   "hud": {
+    "x": 0.01,
+    "y": 0.97,
+    "w": 118,
+    "h": 16
+   },
+   "settings": [
+    {
+     "id": "showText",
+     "name": "Show status text",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "spotify",
+   "name": "Spotify Overlay",
+   "category": "hud",
+   "description": "Shows the song playing in the Spotify desktop app (Windows). Reads the window title only - no login needed. With the chat open it shows buttons for previous, play / pause and next (Windows media keys).",
+   "hud": {
+    "x": 0.99,
+    "y": 0.5,
+    "w": 150,
+    "h": 28
+   },
+   "settings": [
+    {
+     "id": "hidePaused",
+     "name": "Hide when paused",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "controls",
+     "name": "Playback buttons while the chat is open (26.3)",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "cover",
+     "name": "Album cover (looks the song up on iTunes, 26.3 only)",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "equalizer",
+     "name": "Animated equalizer",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "maxWidth",
+     "name": "Maximum width",
+     "type": "number",
+     "default": 150,
+     "min": 80,
+     "max": 260,
+     "step": 10
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "keybind-display",
+   "name": "Keybind Display",
+   "category": "hud",
+   "description": "Lists the module keybinds you have set.",
+   "hud": {
+    "x": 0.99,
+    "y": 0.4,
+    "w": 100,
+    "h": 40
+   },
+   "settings": [
+    {
+     "id": "onlyEnabled",
+     "name": "Only enabled modules",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "max",
+     "name": "Maximum rows",
+     "type": "number",
+     "default": 8,
+     "min": 1,
+     "max": 20,
+     "step": 1
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "fps-optimizer",
+   "name": "FPS Optimizer",
+   "category": "performance",
+   "description": "Applies a tuned set of vanilla video options while enabled and restores yours when disabled.",
+   "settings": [
+    {
+     "id": "preset",
+     "name": "Preset",
+     "type": "enum",
+     "default": "balanced",
+     "options": [
+      "balanced",
+      "competitive",
+      "potato"
+     ]
+    },
+    {
+     "id": "unfocusedLimit",
+     "name": "Limit FPS when unfocused",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "unfocusedFps",
+     "name": "Unfocused FPS",
+     "type": "number",
+     "default": 15,
+     "min": 5,
+     "max": 60,
+     "step": 5
+    }
+   ]
+  },
+  {
+   "id": "entity-culling",
+   "name": "Entity Culling",
+   "category": "performance",
+   "description": "Skips rendering of non-player entities beyond a distance you choose.",
+   "settings": [
+    {
+     "id": "distance",
+     "name": "Entity distance (blocks)",
+     "type": "number",
+     "default": 48,
+     "min": 16,
+     "max": 128,
+     "step": 4
+    },
+    {
+     "id": "keepPlayers",
+     "name": "Always render players",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "cullItems",
+     "name": "Cull dropped items sooner",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "itemDistance",
+     "name": "Item distance (blocks)",
+     "type": "number",
+     "default": 24,
+     "min": 8,
+     "max": 64,
+     "step": 4
+    }
+   ]
+  },
+  {
+   "id": "particle-optimizer",
+   "name": "Particle Optimizer",
+   "category": "performance",
+   "description": "Lowers particle load automatically when the frame rate drops.",
+   "settings": [
+    {
+     "id": "targetFps",
+     "name": "Target FPS",
+     "type": "number",
+     "default": 120,
+     "min": 30,
+     "max": 360,
+     "step": 10
+    },
+    {
+     "id": "floor",
+     "name": "Lowest vanilla setting",
+     "type": "enum",
+     "default": "decreased",
+     "options": [
+      "all",
+      "decreased",
+      "minimal"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dynamic-render-distance",
+   "name": "Dynamic Render Distance",
+   "category": "performance",
+   "description": "Raises or lowers render distance to hold a target frame rate.",
+   "settings": [
+    {
+     "id": "targetFps",
+     "name": "Target FPS",
+     "type": "number",
+     "default": 90,
+     "min": 30,
+     "max": 360,
+     "step": 10
+    },
+    {
+     "id": "min",
+     "name": "Minimum chunks",
+     "type": "number",
+     "default": 6,
+     "min": 2,
+     "max": 16,
+     "step": 1
+    },
+    {
+     "id": "max",
+     "name": "Maximum chunks",
+     "type": "number",
+     "default": 16,
+     "min": 4,
+     "max": 32,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "performance-monitor",
+   "name": "Performance Monitor",
+   "category": "performance",
+   "description": "Live frame-time graph with average and 1% low FPS.",
+   "hud": {
+    "x": 0.01,
+    "y": 0.75,
+    "w": 120,
+    "h": 52
+   },
+   "settings": [
+    {
+     "id": "seconds",
+     "name": "History (s)",
+     "type": "number",
+     "default": 6,
+     "min": 2,
+     "max": 20,
+     "step": 1
+    },
+    {
+     "id": "lows",
+     "name": "Show 1% low",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "performance-diagnostics",
+   "name": "Performance Diagnostics",
+   "category": "performance",
+   "description": "Frame time, entity and particle counts, memory and render distance at a glance.",
+   "hud": {
+    "x": 0.01,
+    "y": 0.88,
+    "w": 118,
+    "h": 62
+   },
+   "settings": [
+    {
+     "id": "entities",
+     "name": "Entities",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "particles",
+     "name": "Air particles",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "chunks",
+     "name": "Render distance",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "memory",
+     "name": "Memory",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "emotes",
+   "name": "Emotes",
+   "category": "cosmetics",
+   "description": "Hold the key to open the emote wheel, point at an emote and let go. Scroll for more emotes. Press the key again to stop an emote.",
+   "settings": [
+    {
+     "id": "seconds",
+     "name": "Duration (s)",
+     "type": "number",
+     "default": 4,
+     "min": 1,
+     "max": 15,
+     "step": 0.5
+    },
+    {
+     "id": "speed",
+     "name": "Animation speed",
+     "type": "number",
+     "default": 1,
+     "min": 0.4,
+     "max": 2,
+     "step": 0.1
+    },
+    {
+     "id": "thirdPerson",
+     "name": "Switch to third person while playing",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "wheel",
+     "name": "Emote wheel (off: play the equipped emote directly)",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "defaultKey": 66,
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "defaultEnabled": true,
+   "holdKey": true
+  },
+  {
+   "id": "cosmetic-particles",
+   "name": "Particle Cosmetics",
+   "category": "cosmetics",
+   "description": "Shows your equipped particle aura (visible in third person and to you only).",
+   "settings": [
+    {
+     "id": "density",
+     "name": "Density",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 2,
+     "step": 0.1
+    },
+    {
+     "id": "firstPerson",
+     "name": "Show in first person",
+     "type": "bool",
+     "default": false
+    }
+   ]
+  },
+  {
+   "id": "viewmodel",
+   "name": "Viewmodel",
+   "category": "visuals",
+   "description": "Position, size and rotation of your first-person hands and held items. Appearance only.",
+   "settings": [
+    {
+     "id": "mainX",
+     "name": "Main hand: sideways",
+     "type": "number",
+     "default": 0,
+     "min": -1,
+     "max": 1,
+     "step": 0.01
+    },
+    {
+     "id": "mainY",
+     "name": "Main hand: height",
+     "type": "number",
+     "default": 0,
+     "min": -1,
+     "max": 1,
+     "step": 0.01
+    },
+    {
+     "id": "mainZ",
+     "name": "Main hand: depth",
+     "type": "number",
+     "default": 0,
+     "min": -1,
+     "max": 1,
+     "step": 0.01
+    },
+    {
+     "id": "mainScale",
+     "name": "Main hand: size",
+     "type": "number",
+     "default": 1,
+     "min": 0.3,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "mainPitch",
+     "name": "Main hand: tilt up / down",
+     "type": "number",
+     "default": 0,
+     "min": -90,
+     "max": 90,
+     "step": 1
+    },
+    {
+     "id": "mainYaw",
+     "name": "Main hand: turn",
+     "type": "number",
+     "default": 0,
+     "min": -90,
+     "max": 90,
+     "step": 1
+    },
+    {
+     "id": "mainRoll",
+     "name": "Main hand: roll",
+     "type": "number",
+     "default": 0,
+     "min": -180,
+     "max": 180,
+     "step": 1
+    },
+    {
+     "id": "linked",
+     "name": "Off hand mirrors the main hand",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "offX",
+     "name": "Off hand: sideways",
+     "type": "number",
+     "default": 0,
+     "min": -1,
+     "max": 1,
+     "step": 0.01
+    },
+    {
+     "id": "offY",
+     "name": "Off hand: height",
+     "type": "number",
+     "default": 0,
+     "min": -1,
+     "max": 1,
+     "step": 0.01
+    },
+    {
+     "id": "offZ",
+     "name": "Off hand: depth",
+     "type": "number",
+     "default": 0,
+     "min": -1,
+     "max": 1,
+     "step": 0.01
+    },
+    {
+     "id": "offScale",
+     "name": "Off hand: size",
+     "type": "number",
+     "default": 1,
+     "min": 0.3,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "offPitch",
+     "name": "Off hand: tilt up / down",
+     "type": "number",
+     "default": 0,
+     "min": -90,
+     "max": 90,
+     "step": 1
+    },
+    {
+     "id": "offYaw",
+     "name": "Off hand: turn",
+     "type": "number",
+     "default": 0,
+     "min": -90,
+     "max": 90,
+     "step": 1
+    },
+    {
+     "id": "offRoll",
+     "name": "Off hand: roll",
+     "type": "number",
+     "default": 0,
+     "min": -180,
+     "max": 180,
+     "step": 1
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "low-shield",
+   "name": "Low Shield",
+   "category": "visuals",
+   "description": "Lowers the shield in first person, also while blocking. Appearance only.",
+   "settings": [
+    {
+     "id": "amount",
+     "name": "Lowering",
+     "type": "number",
+     "default": 0.3,
+     "min": 0,
+     "max": 0.65,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "low-axe",
+   "name": "Low Axe",
+   "category": "visuals",
+   "description": "Lowers axes in first person for a clearer view. Appearance only.",
+   "settings": [
+    {
+     "id": "amount",
+     "name": "Lowering",
+     "type": "number",
+     "default": 0.3,
+     "min": 0,
+     "max": 0.65,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "small-sword",
+   "name": "Small Sword",
+   "category": "visuals",
+   "description": "Smaller first-person swords (and knives). Does not change reach or hits.",
+   "settings": [
+    {
+     "id": "scale",
+     "name": "Sword size",
+     "type": "number",
+     "default": 0.65,
+     "min": 0.3,
+     "max": 1,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "totem-size",
+   "name": "Totem Size",
+   "category": "visuals",
+   "description": "Size of the Totem of Undying in your first-person hands.",
+   "settings": [
+    {
+     "id": "scale",
+     "name": "Size in hand",
+     "type": "number",
+     "default": 0.7,
+     "min": 0.25,
+     "max": 2,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "swing-speed",
+   "name": "Swing Speed",
+   "category": "visuals",
+   "description": "Speed of the first-person swing animation. Only the animation - attack cooldown and hits stay exactly the same.",
+   "settings": [
+    {
+     "id": "speed",
+     "name": "Speed multiplier",
+     "type": "number",
+     "default": 1.5,
+     "min": 0.3,
+     "max": 4,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "camera-motion",
+   "name": "Camera Motion",
+   "category": "visuals",
+   "description": "A soft camera dip when you land and a small lift-off when you jump, in first person.",
+   "settings": [
+    {
+     "id": "landBounce",
+     "name": "Landing dip",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "jumpDip",
+     "name": "Jump lift-off",
+     "type": "number",
+     "default": 0.4,
+     "min": 0,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "stiffness",
+     "name": "Spring stiffness",
+     "type": "number",
+     "default": 1,
+     "min": 0.4,
+     "max": 2,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "jump-circles",
+   "name": "Jump Circles",
+   "category": "visuals",
+   "description": "Glowing circles on the ground where you jump off and land.",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Design",
+     "type": "enum",
+     "default": "double",
+     "options": [
+      "single",
+      "double",
+      "pulse",
+      "reactor"
+     ]
+    },
+    {
+     "id": "when",
+     "name": "Show on",
+     "type": "enum",
+     "default": "both",
+     "options": [
+      "landing",
+      "jump",
+      "both"
+     ]
+    },
+    {
+     "id": "color",
+     "name": "Color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "color2",
+     "name": "Second color",
+     "type": "color",
+     "default": "#FF8A9FFF"
+    },
+    {
+     "id": "radius",
+     "name": "Radius (blocks)",
+     "type": "number",
+     "default": 1.2,
+     "min": 0.5,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "duration",
+     "name": "Duration (s)",
+     "type": "number",
+     "default": 0.8,
+     "min": 0.3,
+     "max": 2.5,
+     "step": 0.1
+    },
+    {
+     "id": "opacity",
+     "name": "Opacity",
+     "type": "number",
+     "default": 0.9,
+     "min": 0.1,
+     "max": 1,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "landing-fx",
+   "name": "Landing FX",
+   "category": "visuals",
+   "description": "Dust in the color of the ground and an impact ring when you land. Harder landings kick up more; long falls add a shockwave.",
+   "settings": [
+    {
+     "id": "dust",
+     "name": "Surface dust",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "ring",
+     "name": "Impact ring",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "shockwave",
+     "name": "Shockwave after long falls",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "minFall",
+     "name": "Minimum fall (blocks)",
+     "type": "number",
+     "default": 1.5,
+     "min": 0.5,
+     "max": 6,
+     "step": 0.5
+    },
+    {
+     "id": "amount",
+     "name": "Dust amount",
+     "type": "number",
+     "default": 14,
+     "min": 4,
+     "max": 50,
+     "step": 1
+    },
+    {
+     "id": "ringColor",
+     "name": "Ring color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "footsteps",
+   "name": "Footsteps",
+   "category": "visuals",
+   "description": "Fading footprints on the ground behind you.",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Design",
+     "type": "enum",
+     "default": "prints",
+     "options": [
+      "prints",
+      "glow",
+      "rings",
+      "sparks"
+     ]
+    },
+    {
+     "id": "color",
+     "name": "Color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "seconds",
+     "name": "Visible for (s)",
+     "type": "number",
+     "default": 4,
+     "min": 1,
+     "max": 12,
+     "step": 0.5
+    },
+    {
+     "id": "size",
+     "name": "Size",
+     "type": "number",
+     "default": 1,
+     "min": 0.5,
+     "max": 2,
+     "step": 0.1
+    },
+    {
+     "id": "sprintOnly",
+     "name": "Only while sprinting",
+     "type": "bool",
+     "default": false
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "player-trails",
+   "name": "Player Trails",
+   "category": "visuals",
+   "description": "A continuous ribbon behind you instead of single particles: ribbon, twin ribbons, rainbow or a flame tail. Visible in third person.",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Trail",
+     "type": "enum",
+     "default": "ribbon",
+     "options": [
+      "ribbon",
+      "twin",
+      "rainbow",
+      "flame"
+     ]
+    },
+    {
+     "id": "color",
+     "name": "Color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "color2",
+     "name": "Fade-out color",
+     "type": "color",
+     "default": "#FF8A9FFF"
+    },
+    {
+     "id": "seconds",
+     "name": "Length (s)",
+     "type": "number",
+     "default": 1.2,
+     "min": 0.3,
+     "max": 4,
+     "step": 0.1
+    },
+    {
+     "id": "width",
+     "name": "Width",
+     "type": "number",
+     "default": 4,
+     "min": 1,
+     "max": 12,
+     "step": 0.5
+    },
+    {
+     "id": "glow",
+     "name": "Soft glow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "height",
+     "name": "Attached at",
+     "type": "enum",
+     "default": "back",
+     "options": [
+      "feet",
+      "back",
+      "head"
+     ]
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "totem-particles",
+   "name": "Totem Particles",
+   "category": "visuals",
+   "description": "A custom burst when you or another player pops a Totem of Undying.",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Burst",
+     "type": "enum",
+     "default": "sparks",
+     "options": [
+      "sparks",
+      "hearts",
+      "nova",
+      "firework",
+      "galaxy"
+     ]
+    },
+    {
+     "id": "color1",
+     "name": "Primary color",
+     "type": "color",
+     "default": "#FFFFD166"
+    },
+    {
+     "id": "color2",
+     "name": "Secondary color",
+     "type": "color",
+     "default": "#FF5CE6A1"
+    },
+    {
+     "id": "amount",
+     "name": "Particle amount",
+     "type": "number",
+     "default": 40,
+     "min": 10,
+     "max": 120,
+     "step": 1
+    },
+    {
+     "id": "rings",
+     "name": "Rings",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "others",
+     "name": "Other players too",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "explosion-fx",
+   "name": "Explosion FX",
+   "category": "visuals",
+   "description": "Explosions get a pressure ring, a glowing burst, flying embers and a short flash when you are close.",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Style",
+     "type": "enum",
+     "default": "shockwave",
+     "options": [
+      "shockwave",
+      "inferno",
+      "nova",
+      "void"
+     ]
+    },
+    {
+     "id": "color1",
+     "name": "Primary color",
+     "type": "color",
+     "default": "#FFFFD166"
+    },
+    {
+     "id": "color2",
+     "name": "Secondary color",
+     "type": "color",
+     "default": "#FFFF5C2D"
+    },
+    {
+     "id": "amount",
+     "name": "Particle amount",
+     "type": "number",
+     "default": 36,
+     "min": 8,
+     "max": 120,
+     "step": 1
+    },
+    {
+     "id": "flash",
+     "name": "Screen flash when close",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "flashRange",
+     "name": "Flash range (blocks)",
+     "type": "number",
+     "default": 10,
+     "min": 3,
+     "max": 24,
+     "step": 1
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "world-effects",
+   "name": "World Effects",
+   "category": "visuals",
+   "description": "Extra ambience around you: autumn leaves, prismatic bubbles, wandering souls, prism shards, lunar moths, rune blooms, light pillars and rift sparks. Combine as many as you like.",
+   "settings": [
+    {
+     "id": "leaves",
+     "name": "Autumn leaves",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bubbles",
+     "name": "Prismatic bubbles",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "souls",
+     "name": "Wandering souls",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shards",
+     "name": "Prism shards",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "moths",
+     "name": "Lunar moths",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "runes",
+     "name": "Rune blooms",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "pillars",
+     "name": "Light pillars",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "rifts",
+     "name": "Rift sparks",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "customColors",
+     "name": "Use my colors",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "color1",
+     "name": "Primary color",
+     "type": "color",
+     "default": "#FFC4A0FF"
+    },
+    {
+     "id": "color2",
+     "name": "Highlight color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "density",
+     "name": "Density",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "radius",
+     "name": "Radius (blocks)",
+     "type": "number",
+     "default": 14,
+     "min": 5,
+     "max": 28,
+     "step": 1
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "shooting-stars",
+   "name": "Shooting Stars",
+   "category": "visuals",
+   "description": "Shooting stars with fading tails cross the sky, with an occasional meteor shower.",
+   "settings": [
+    {
+     "id": "frequency",
+     "name": "Stars per minute",
+     "type": "number",
+     "default": 12,
+     "min": 1,
+     "max": 60,
+     "step": 1
+    },
+    {
+     "id": "showerChance",
+     "name": "Meteor shower chance",
+     "type": "number",
+     "default": 0.15,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "length",
+     "name": "Tail length",
+     "type": "number",
+     "default": 1,
+     "min": 0.3,
+     "max": 2.5,
+     "step": 0.1
+    },
+    {
+     "id": "color",
+     "name": "Color",
+     "type": "color",
+     "default": "#FFDAE8FF"
+    },
+    {
+     "id": "nightOnly",
+     "name": "Night only",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "storm",
+   "name": "Storm",
+   "category": "visuals",
+   "description": "A thunderstorm only you can see: rain, dark sky, lightning flashes and distant thunder. The weather on the server does not change.",
+   "settings": [
+    {
+     "id": "intensity",
+     "name": "Rain intensity",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "thunder",
+     "name": "Dark thunder sky",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "lightning",
+     "name": "Lightning flashes",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "lightningRate",
+     "name": "Flashes per minute",
+     "type": "number",
+     "default": 5,
+     "min": 1,
+     "max": 20,
+     "step": 1
+    },
+    {
+     "id": "sound",
+     "name": "Thunder sound",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "no-clouds",
+   "name": "No Clouds",
+   "category": "visuals",
+   "description": "Hides the clouds while enabled and puts your own setting back afterwards.",
+   "settings": [],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "clear-water",
+   "name": "Clear Water",
+   "category": "visuals",
+   "description": "Removes the fog under water so you can see far while diving.",
+   "settings": [],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "no-particles",
+   "name": "No Particles",
+   "category": "performance",
+   "description": "Hides all Minecraft particles. Air Client effects can be hidden too.",
+   "settings": [
+    {
+     "id": "air",
+     "name": "Also hide Air Client particles",
+     "type": "bool",
+     "default": false
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "item-physics",
+   "name": "Item Physics",
+   "category": "visuals",
+   "description": "Dropped items tumble while falling and lie flat on the ground instead of hovering and spinning. Pickup stays the same.",
+   "settings": [
+    {
+     "id": "tumble",
+     "name": "Tumble in the air",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "tumbleSpeed",
+     "name": "Tumble speed",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "attack-indicator",
+   "name": "Attack Indicator",
+   "category": "pvp",
+   "description": "Shows your attack cooldown at the crosshair in one of eight designs. Same information as the vanilla indicator, which is hidden while this is on.",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Design",
+     "type": "enum",
+     "default": "ring",
+     "options": [
+      "ring",
+      "arc",
+      "bar",
+      "split",
+      "segments",
+      "battery",
+      "brackets",
+      "hairline"
+     ]
+    },
+    {
+     "id": "color",
+     "name": "Color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "readyColor",
+     "name": "Ready color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "size",
+     "name": "Size",
+     "type": "number",
+     "default": 1,
+     "min": 0.5,
+     "max": 2.5,
+     "step": 0.1
+    },
+    {
+     "id": "offsetY",
+     "name": "Distance below crosshair",
+     "type": "number",
+     "default": 12,
+     "min": -40,
+     "max": 60,
+     "step": 1
+    },
+    {
+     "id": "hideWhenReady",
+     "name": "Hide when ready",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "target",
+     "name": "Ready flash only with a target",
+     "type": "bool",
+     "default": false
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "xp-bar",
+   "name": "Experience Bar",
+   "category": "hud",
+   "description": "An animated experience bar you can move and scale, in six themes. Hides the vanilla bar.",
+   "hud": {
+    "x": 0.5,
+    "y": 0.9,
+    "w": 182,
+    "h": 12
+   },
+   "settings": [
+    {
+     "id": "theme",
+     "name": "Theme",
+     "type": "enum",
+     "default": "stream",
+     "options": [
+      "stream",
+      "segments",
+      "pulse",
+      "glass",
+      "rainbow",
+      "thin"
+     ]
+    },
+    {
+     "id": "barColor",
+     "name": "Bar color",
+     "type": "color",
+     "default": "#FF7CFF6B"
+    },
+    {
+     "id": "barColor2",
+     "name": "Second color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "width",
+     "name": "Width",
+     "type": "number",
+     "default": 182,
+     "min": 60,
+     "max": 320,
+     "step": 2
+    },
+    {
+     "id": "thickness",
+     "name": "Thickness",
+     "type": "number",
+     "default": 5,
+     "min": 2,
+     "max": 12,
+     "step": 1
+    },
+    {
+     "id": "level",
+     "name": "Level number",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "hideVanilla",
+     "name": "Hide vanilla bar",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "shulker-preview",
+   "name": "Shulker Preview",
+   "category": "hud",
+   "description": "Hover a shulker box in any inventory to see its 27 slots. Read-only - shows what the item already tells your client.",
+   "settings": [
+    {
+     "id": "tint",
+     "name": "Tint in the color of the box",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "scale",
+     "name": "Size",
+     "type": "number",
+     "default": 1,
+     "min": 0.6,
+     "max": 1.6,
+     "step": 0.1
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "defaultEnabled": true
+  },
+  {
+   "id": "waypoints",
+   "name": "Waypoints",
+   "category": "hud",
+   "description": "Press the key to mark where you stand; hold sneak and press it to remove the nearest mark. Marks are kept per world or server and dimension and shown as a beam with name and distance. A death point is added when you die.",
+   "settings": [
+    {
+     "id": "beam",
+     "name": "Beam",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "distance",
+     "name": "Distance",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "deathPoint",
+     "name": "Mark where you died",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "color",
+     "name": "Color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "maxDistance",
+     "name": "Hide beyond (blocks, 0 = never)",
+     "type": "number",
+     "default": 0,
+     "min": 0,
+     "max": 5000,
+     "step": 50
+    },
+    {
+     "id": "scale",
+     "name": "Label size",
+     "type": "number",
+     "default": 1,
+     "min": 0.6,
+     "max": 2,
+     "step": 0.1
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "defaultKey": 78,
+   "holdKey": true
+  },
+  {
+   "id": "auto-reconnect",
+   "name": "Auto Reconnect",
+   "category": "hud",
+   "description": "When you lose the connection it joins the same server again after a countdown. Leave the screen to stop it.",
+   "settings": [
+    {
+     "id": "delay",
+     "name": "Wait (s)",
+     "type": "number",
+     "default": 5,
+     "min": 2,
+     "max": 60,
+     "step": 1
+    },
+    {
+     "id": "attempts",
+     "name": "Maximum tries",
+     "type": "number",
+     "default": 5,
+     "min": 1,
+     "max": 20,
+     "step": 1
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "key-sounds",
+   "name": "Creamy Keys",
+   "category": "hud",
+   "description": "Soft keyboard sounds while you press keys in game. Played on your computer only.",
+   "settings": [
+    {
+     "id": "volume",
+     "name": "Volume",
+     "type": "number",
+     "default": 0.35,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "pitchVariation",
+     "name": "Pitch variation",
+     "type": "number",
+     "default": 0.08,
+     "min": 0,
+     "max": 0.3,
+     "step": 0.01
+    },
+    {
+     "id": "mouse",
+     "name": "Mouse buttons too",
+     "type": "bool",
+     "default": false
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "halo",
+   "name": "Halo",
+   "category": "cosmetics",
+   "description": "A glowing ring floating above your head, visible in third person.",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Design",
+     "type": "enum",
+     "default": "classic",
+     "options": [
+      "classic",
+      "double",
+      "spiked",
+      "orbit"
+     ]
+    },
+    {
+     "id": "color",
+     "name": "Color",
+     "type": "color",
+     "default": "#FFFFE9A8"
+    },
+    {
+     "id": "size",
+     "name": "Size",
+     "type": "number",
+     "default": 1,
+     "min": 0.5,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "height",
+     "name": "Height",
+     "type": "number",
+     "default": 0.25,
+     "min": 0,
+     "max": 0.8,
+     "step": 0.05
+    },
+    {
+     "id": "bob",
+     "name": "Gentle bobbing",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "china-hat",
+   "name": "China Hat",
+   "category": "cosmetics",
+   "description": "A wide neon cone hat with rotating spokes and a glowing rim, visible in third person.",
+   "settings": [
+    {
+     "id": "color",
+     "name": "Color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "color2",
+     "name": "Rim color",
+     "type": "color",
+     "default": "#FF8A9FFF"
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "size",
+     "name": "Size",
+     "type": "number",
+     "default": 1,
+     "min": 0.6,
+     "max": 1.6,
+     "step": 0.05
+    },
+    {
+     "id": "spokes",
+     "name": "Spokes",
+     "type": "number",
+     "default": 12,
+     "min": 6,
+     "max": 24,
+     "step": 1
+    },
+    {
+     "id": "spin",
+     "name": "Spin speed",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 4,
+     "step": 0.1
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "hand-animations",
+   "name": "Hand Animations",
+   "category": "visuals",
+   "description": "How far your hand dips when you switch items or after an attack, plus an optional gentle idle sway. Appearance only - the attack cooldown stays the same.",
+   "settings": [
+    {
+     "id": "equipDip",
+     "name": "Dip when switching / after attacks",
+     "type": "number",
+     "default": 0.5,
+     "min": 0,
+     "max": 1.5,
+     "step": 0.05
+    },
+    {
+     "id": "idleSway",
+     "name": "Idle sway",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "swayAmount",
+     "name": "Sway amount",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "sword-inspect",
+   "name": "Sword Inspect",
+   "category": "visuals",
+   "description": "Press the key to turn your sword in your hand and look at it. Attacking, using an item or switching slots stops it. Knives use their own inspect trick.",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Animation",
+     "type": "enum",
+     "default": "turn",
+     "options": [
+      "turn",
+      "flip",
+      "spin"
+     ]
+    },
+    {
+     "id": "seconds",
+     "name": "Duration (s)",
+     "type": "number",
+     "default": 2.4,
+     "min": 1,
+     "max": 5,
+     "step": 0.1
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "defaultKey": 89,
+   "holdKey": true
+  },
+  {
+   "id": "low-fire",
+   "name": "Low Fire",
+   "category": "visuals",
+   "description": "Moves the burning overlay down in first person so you can still see while on fire.",
+   "settings": [
+    {
+     "id": "amount",
+     "name": "Lowering",
+     "type": "number",
+     "default": 0.3,
+     "min": 0,
+     "max": 0.6,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "fog-control",
+   "name": "Fog Control",
+   "category": "visuals",
+   "description": "Where the distance fog starts and ends, as a share of your render distance. Thick for a misty look, or far for a clear view. Nothing beyond your render distance becomes visible.",
+   "settings": [
+    {
+     "id": "start",
+     "name": "Fog start (share of render distance)",
+     "type": "number",
+     "default": 0.85,
+     "min": 0,
+     "max": 1.5,
+     "step": 0.05
+    },
+    {
+     "id": "end",
+     "name": "Fog end (share of render distance)",
+     "type": "number",
+     "default": 1,
+     "min": 0.1,
+     "max": 2,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "biome-ambience",
+   "name": "Biome Ambience",
+   "category": "visuals",
+   "description": "Ambient particles that match the biome you are in: sea spray, swamp and jungle mist, nether embers and spores, basalt ash, end dust, meadow pollen and cherry petals, mountain wind and forest leaves.",
+   "settings": [
+    {
+     "id": "ocean",
+     "name": "Ocean spray",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "swamp",
+     "name": "Swamp mist",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "jungle",
+     "name": "Jungle mist",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "nether",
+     "name": "Nether embers and spores",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "basalt",
+     "name": "Basalt ash",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "end",
+     "name": "End dust",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "meadow",
+     "name": "Meadow pollen and petals",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "peaks",
+     "name": "Mountain wind",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "forest",
+     "name": "Forest leaves",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "density",
+     "name": "Density",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "constellations",
+   "name": "Constellations",
+   "category": "visuals",
+   "description": "Star patterns joined by faint lines in the night sky. They turn with the sky through the night.",
+   "settings": [
+    {
+     "id": "count",
+     "name": "Constellations",
+     "type": "number",
+     "default": 12,
+     "min": 3,
+     "max": 16,
+     "step": 1
+    },
+    {
+     "id": "color",
+     "name": "Star color",
+     "type": "color",
+     "default": "#FFDCE6FF"
+    },
+    {
+     "id": "lines",
+     "name": "Connecting lines",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "twinkle",
+     "name": "Twinkle",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "money-rain",
+   "name": "Money Rain",
+   "category": "cosmetics",
+   "description": "Bills and coins drift down around you, with a burst of cash when you get a kill. Visible to you only.",
+   "settings": [
+    {
+     "id": "rain",
+     "name": "Money rain",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "density",
+     "name": "Density",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.1
+    },
+    {
+     "id": "onKill",
+     "name": "Cash burst on kill",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "menu-sounds",
+   "name": "Menu Sounds",
+   "category": "hud",
+   "description": "Soft sounds when you open or close the Air Client menu and when you switch a module on or off.",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Sound set",
+     "type": "enum",
+     "default": "glass",
+     "options": [
+      "glass",
+      "bell",
+      "click"
+     ]
+    },
+    {
+     "id": "volume",
+     "name": "Volume",
+     "type": "number",
+     "default": 0.6,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "name-changer",
+   "name": "Name Changer",
+   "category": "hud",
+   "description": "Shows another name instead of yours - on your nametag, in the tab list and in chat - on your screen only. Your account and the name other players see stay the same.",
+   "settings": [
+    {
+     "id": "name",
+     "name": "Shown name",
+     "type": "text",
+     "default": "Player"
+    },
+    {
+     "id": "nametag",
+     "name": "Nametag",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "tab",
+     "name": "Tab list",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "chat",
+     "name": "Chat",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "skin-changer",
+   "name": "Skin Changer",
+   "category": "cosmetics",
+   "description": "Wear another skin on your screen only: a PNG from config/airclient/skins or the skin of any Minecraft username. Other players still see your real skin.",
+   "settings": [
+    {
+     "id": "source",
+     "name": "Skin from",
+     "type": "enum",
+     "default": "file",
+     "options": [
+      "file",
+      "username"
+     ]
+    },
+    {
+     "id": "file",
+     "name": "PNG file name",
+     "type": "text",
+     "default": "skin.png"
+    },
+    {
+     "id": "username",
+     "name": "Minecraft username",
+     "type": "text",
+     "default": ""
+    },
+    {
+     "id": "model",
+     "name": "Arms",
+     "type": "enum",
+     "default": "auto",
+     "options": [
+      "auto",
+      "wide",
+      "slim"
+     ]
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "enchant-glint",
+   "name": "Enchant Glint",
+   "category": "visuals",
+   "description": "Color, speed and strength of the enchantment shimmer on items and armor. Changing the color reloads resources once.",
+   "settings": [
+    {
+     "id": "color",
+     "name": "Color",
+     "type": "enum",
+     "default": "purple",
+     "options": [
+      "vanilla",
+      "purple",
+      "red",
+      "blue",
+      "green",
+      "gold",
+      "white",
+      "rainbow"
+     ]
+    },
+    {
+     "id": "speed",
+     "name": "Speed",
+     "type": "number",
+     "default": 0.5,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "strength",
+     "name": "Strength",
+     "type": "number",
+     "default": 0.75,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "depth-of-field",
+   "name": "Depth of Field",
+   "category": "visuals",
+   "description": "Blurs what is far in front of or behind the point you focus on, like a camera lens. Works with or without Air Shaders.",
+   "settings": [
+    {
+     "id": "focus",
+     "name": "Focus on",
+     "type": "enum",
+     "default": "crosshair",
+     "options": [
+      "crosshair",
+      "distance"
+     ]
+    },
+    {
+     "id": "distance",
+     "name": "Focus distance (blocks)",
+     "type": "number",
+     "default": 12,
+     "min": 1,
+     "max": 200,
+     "step": 1
+    },
+    {
+     "id": "range",
+     "name": "Sharp zone (blocks)",
+     "type": "number",
+     "default": 6,
+     "min": 0,
+     "max": 60,
+     "step": 1
+    },
+    {
+     "id": "strength",
+     "name": "Blur strength",
+     "type": "number",
+     "default": 0.7,
+     "min": 0.1,
+     "max": 1,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "sun-rays",
+   "name": "Sun Rays",
+   "category": "visuals",
+   "description": "Light shafts that stream from the sun past mountains, trees and clouds. Works with or without Air Shaders.",
+   "settings": [
+    {
+     "id": "strength",
+     "name": "Strength",
+     "type": "number",
+     "default": 0.6,
+     "min": 0.1,
+     "max": 1.5,
+     "step": 0.05
+    },
+    {
+     "id": "length",
+     "name": "Ray length",
+     "type": "number",
+     "default": 1,
+     "min": 0.3,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "moon",
+     "name": "Moon rays at night",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "pets",
+   "name": "Pets",
+   "category": "cosmetics",
+   "description": "A companion that follows you around and sits down when you stand still. Only you can see it; it cannot be hit and the server never hears of it.",
+   "settings": [
+    {
+     "id": "type",
+     "name": "Pet",
+     "type": "enum",
+     "default": "cat",
+     "options": [
+      "cat",
+      "wolf",
+      "fox",
+      "parrot",
+      "axolotl",
+      "frog",
+      "allay",
+      "bee",
+      "rabbit",
+      "chicken"
+     ]
+    },
+    {
+     "id": "side",
+     "name": "Walks on your",
+     "type": "enum",
+     "default": "left",
+     "options": [
+      "left",
+      "right"
+     ]
+    },
+    {
+     "id": "sit",
+     "name": "Sit when you stand still",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "name",
+     "name": "Name tag (empty = none)",
+     "type": "text",
+     "default": ""
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "lyrics",
+   "name": "Lyrics",
+   "category": "hud",
+   "description": "Synced lyrics of the song that is playing - Spotify, or any player that shows up in the Windows media controls. In the world mode every new line appears ahead of you, where you walk or look, word by word like a music edit, and stays there as you move on. Song and position come from Windows (no login). The lyrics come from the public lrclib.net database; only artist, title, album and song length are sent there.",
+   "hud": {
+    "x": 0.5,
+    "y": 0.8,
+    "w": 220,
+    "h": 30
+   },
+   "settings": [
+    {
+     "id": "mode",
+     "name": "Show",
+     "type": "enum",
+     "default": "world",
+     "options": [
+      "world",
+      "hud",
+      "both"
+     ]
+    },
+    {
+     "id": "player",
+     "name": "Player",
+     "type": "enum",
+     "default": "spotify",
+     "options": [
+      "spotify",
+      "any"
+     ]
+    },
+    {
+     "id": "preset",
+     "name": "Style preset (custom = the settings below)",
+     "type": "enum",
+     "default": "edit",
+     "options": [
+      "edit",
+      "cinema",
+      "neon",
+      "minimal",
+      "custom"
+     ]
+    },
+    {
+     "id": "font",
+     "name": "Font",
+     "type": "enum",
+     "default": "inter",
+     "options": [
+      "minecraft",
+      "inter",
+      "exo2",
+      "montserrat",
+      "audiowide",
+      "russoone",
+      "chakrapetch",
+      "play",
+      "titanone",
+      "sharetechmono",
+      "quantico",
+      "rajdhani",
+      "blackopsone",
+      "electrolize",
+      "uniform",
+      "galactic"
+     ]
+    },
+    {
+     "id": "effect",
+     "name": "Text effect",
+     "type": "enum",
+     "default": "outline",
+     "options": [
+      "outline",
+      "shadow",
+      "glow",
+      "plain"
+     ]
+    },
+    {
+     "id": "karaoke",
+     "name": "Highlight sung words",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "sung",
+     "name": "Already sung lyrics (fade = fade out, line = gone when the next line appears, words = each word goes when the next one starts)",
+     "type": "enum",
+     "default": "fade",
+     "options": [
+      "fade",
+      "line",
+      "words"
+     ]
+    },
+    {
+     "id": "hideRepeats",
+     "name": "Do not show lines again that were already sung (repeated chorus)",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "worldStyle",
+     "name": "World: style (air = floating lines, versefall = 3D words around you)",
+     "type": "enum",
+     "default": "air",
+     "options": [
+      "air",
+      "versefall"
+     ]
+    },
+    {
+     "id": "vfLayout",
+     "name": "Versefall: words scattered around the crosshair or in a row",
+     "type": "enum",
+     "default": "scatter",
+     "options": [
+      "scatter",
+      "row"
+     ]
+    },
+    {
+     "id": "vfWords",
+     "name": "Versefall: one word at a time or the whole line",
+     "type": "enum",
+     "default": "word",
+     "options": [
+      "word",
+      "line"
+     ]
+    },
+    {
+     "id": "vfUppercase",
+     "name": "Versefall: capital letters",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "vfFollow",
+     "name": "Versefall: words move along with you",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "vfSize",
+     "name": "Versefall: size",
+     "type": "number",
+     "default": 0.17,
+     "min": 0.05,
+     "max": 0.5,
+     "step": 0.01
+    },
+    {
+     "id": "vfGlow",
+     "name": "Versefall: glow",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "vfOutline",
+     "name": "Versefall: outline",
+     "type": "number",
+     "default": 0.7,
+     "min": 0,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "vfBounce",
+     "name": "Versefall: bounce",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "vfBlur",
+     "name": "Versefall: motion blur when words appear",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "vfDistMin",
+     "name": "Versefall: nearest distance (blocks)",
+     "type": "number",
+     "default": 4,
+     "min": 2,
+     "max": 16,
+     "step": 1
+    },
+    {
+     "id": "vfDistMax",
+     "name": "Versefall: farthest distance (blocks)",
+     "type": "number",
+     "default": 9,
+     "min": 3,
+     "max": 24,
+     "step": 1
+    },
+    {
+     "id": "vfGlitch",
+     "name": "Versefall: glitch flicker",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "follow",
+     "name": "World: lines appear where you",
+     "type": "enum",
+     "default": "walk",
+     "options": [
+      "walk",
+      "look"
+     ]
+    },
+    {
+     "id": "animation",
+     "name": "World: animation",
+     "type": "enum",
+     "default": "words",
+     "options": [
+      "words",
+      "rise",
+      "pop",
+      "fade"
+     ]
+    },
+    {
+     "id": "placement",
+     "name": "World: placement",
+     "type": "enum",
+     "default": "around",
+     "options": [
+      "around",
+      "ahead",
+      "scattered"
+     ]
+    },
+    {
+     "id": "emphasis",
+     "name": "World: bigger, coloured shouted words (CAPS or !)",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "sparks",
+     "name": "World: sparks where words appear",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "distance",
+     "name": "World: distance (blocks)",
+     "type": "number",
+     "default": 9,
+     "min": 3,
+     "max": 24,
+     "step": 0.5
+    },
+    {
+     "id": "height",
+     "name": "World: height above your eyes (blocks)",
+     "type": "number",
+     "default": 0.6,
+     "min": -2,
+     "max": 4,
+     "step": 0.1
+    },
+    {
+     "id": "size",
+     "name": "World: text size",
+     "type": "number",
+     "default": 2,
+     "min": 0.4,
+     "max": 5,
+     "step": 0.1
+    },
+    {
+     "id": "spread",
+     "name": "World: sideways variety (blocks)",
+     "type": "number",
+     "default": 1.5,
+     "min": 0,
+     "max": 6,
+     "step": 0.25
+    },
+    {
+     "id": "refollow",
+     "name": "World: line comes back in front when you turn away",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "intro",
+     "name": "World: show the song name before the first line",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "worldBackground",
+     "name": "World: dark plate behind the text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "lines",
+     "name": "Lines",
+     "type": "enum",
+     "default": "3",
+     "options": [
+      "1",
+      "3"
+     ]
+    },
+    {
+     "id": "align",
+     "name": "Alignment",
+     "type": "enum",
+     "default": "center",
+     "options": [
+      "center",
+      "left"
+     ]
+    },
+    {
+     "id": "title",
+     "name": "Show artist and title",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "hidePaused",
+     "name": "Hide when paused",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "width",
+     "name": "Width",
+     "type": "number",
+     "default": 220,
+     "min": 100,
+     "max": 400,
+     "step": 10
+    },
+    {
+     "id": "offset",
+     "name": "Timing offset (ms)",
+     "type": "number",
+     "default": 0,
+     "min": -3000,
+     "max": 3000,
+     "step": 50
+    },
+    {
+     "id": "activeColor",
+     "name": "Current line color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "emphasisColor",
+     "name": "Emphasis color",
+     "type": "color",
+     "default": "#FFFFD166"
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "discord-presence",
+   "name": "Discord Presence",
+   "category": "hud",
+   "description": "Shows on your Discord profile that you are playing, through the Discord app on this PC (Windows). The server address is only shown if you switch it on.",
+   "settings": [
+    {
+     "id": "server",
+     "name": "Show server address",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "dimension",
+     "name": "Show dimension",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "elapsed",
+     "name": "Show time played",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "title-drop",
+   "name": "Title Drop",
+   "category": "visuals",
+   "description": "When a new song starts, its title drops onto the screen like a film title card. (From Versefall.)",
+   "settings": [
+    {
+     "id": "seconds",
+     "name": "Shown for (s)",
+     "type": "number",
+     "default": 4,
+     "min": 2,
+     "max": 8,
+     "step": 0.5
+    },
+    {
+     "id": "size",
+     "name": "Size",
+     "type": "number",
+     "default": 1,
+     "min": 0.5,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "position",
+     "name": "Position",
+     "type": "enum",
+     "default": "center",
+     "options": [
+      "center",
+      "top",
+      "bottom"
+     ]
+    },
+    {
+     "id": "backdrop",
+     "name": "Dark band behind the title",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "songColor",
+     "name": "In the colour of the album (needs the Spotify overlay with covers)",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "lyric-pulse",
+   "name": "Lyric Pulse",
+   "category": "visuals",
+   "description": "The screen edges glow softly each time a new lyric line starts (needs the Lyrics module). (From Versefall.)",
+   "settings": [
+    {
+     "id": "strength",
+     "name": "Strength",
+     "type": "number",
+     "default": 0.5,
+     "min": 0.1,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "length",
+     "name": "Length (ms)",
+     "type": "number",
+     "default": 700,
+     "min": 200,
+     "max": 2000,
+     "step": 50
+    },
+    {
+     "id": "songColor",
+     "name": "In the colour of the album",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "song-progress",
+   "name": "Song Progress",
+   "category": "visuals",
+   "description": "A thin line in the song's colour fills up as the song plays: across the top, the bottom, or over the hotbar. (From Versefall.)",
+   "settings": [
+    {
+     "id": "position",
+     "name": "Position",
+     "type": "enum",
+     "default": "top",
+     "options": [
+      "top",
+      "bottom",
+      "hotbar"
+     ]
+    },
+    {
+     "id": "thickness",
+     "name": "Thickness",
+     "type": "number",
+     "default": 2,
+     "min": 1,
+     "max": 6,
+     "step": 0.5
+    },
+    {
+     "id": "glow",
+     "name": "Glow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "songColor",
+     "name": "In the colour of the album",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "album-glow",
+   "name": "Album Glow",
+   "category": "visuals",
+   "description": "A soft glow in the album's colour breathes in from the screen edges while a song plays. (From Versefall.)",
+   "settings": [
+    {
+     "id": "strength",
+     "name": "Strength",
+     "type": "number",
+     "default": 0.6,
+     "min": 0.1,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "pulse",
+     "name": "Swell on every lyric line",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "music-notes",
+   "name": "Music Notes",
+   "category": "visuals",
+   "description": "Little note chips drift up around you while a song plays, ringed in the song's colour. Only you see them. (From Versefall.)",
+   "settings": [
+    {
+     "id": "amount",
+     "name": "Notes per second",
+     "type": "number",
+     "default": 2,
+     "min": 0.5,
+     "max": 6,
+     "step": 0.5
+    },
+    {
+     "id": "onLyrics",
+     "name": "A burst on every lyric line",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "visualizer",
+   "name": "Visualizer",
+   "category": "hud",
+   "description": "Equalizer bars that bounce while a song plays, in the song's colour, kicking on every lyric line. (From Versefall.)",
+   "hud": {
+    "x": 0.01,
+    "y": 0.92,
+    "w": 120,
+    "h": 30
+   },
+   "settings": [
+    {
+     "id": "bars",
+     "name": "Bars",
+     "type": "number",
+     "default": 24,
+     "min": 6,
+     "max": 48,
+     "step": 1
+    },
+    {
+     "id": "barsWidth",
+     "name": "Width",
+     "type": "number",
+     "default": 120,
+     "min": 40,
+     "max": 300,
+     "step": 5
+    },
+    {
+     "id": "barsHeight",
+     "name": "Height",
+     "type": "number",
+     "default": 30,
+     "min": 10,
+     "max": 120,
+     "step": 2
+    },
+    {
+     "id": "style",
+     "name": "Style",
+     "type": "enum",
+     "default": "bars",
+     "options": [
+      "bars",
+      "mirror"
+     ]
+    },
+    {
+     "id": "colors",
+     "name": "Colours",
+     "type": "enum",
+     "default": "song",
+     "options": [
+      "song",
+      "accent",
+      "rainbow"
+     ]
+    },
+    {
+     "id": "peaks",
+     "name": "Peak dots",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "textColor",
+     "name": "Text color",
+     "type": "color",
+     "default": "#FFFFFFFF"
+    },
+    {
+     "id": "accentColor",
+     "name": "Accent color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "textStyle",
+     "name": "Text style",
+     "type": "enum",
+     "default": "normal",
+     "options": [
+      "normal",
+      "bold",
+      "italic"
+     ]
+    },
+    {
+     "id": "chroma",
+     "name": "Chroma text",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "shadow",
+     "name": "Text shadow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "background",
+     "name": "Background",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bgColor",
+     "name": "Background color",
+     "type": "color",
+     "default": "#8C090B10"
+    },
+    {
+     "id": "border",
+     "name": "Border",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "borderColor",
+     "name": "Border color",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "radius",
+     "name": "Corner radius",
+     "type": "number",
+     "default": 3,
+     "min": 0,
+     "max": 8,
+     "step": 1
+    },
+    {
+     "id": "padding",
+     "name": "Padding",
+     "type": "number",
+     "default": 4,
+     "min": 0,
+     "max": 12,
+     "step": 1
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "hit-markers",
+   "name": "Hit Markers",
+   "category": "pvp",
+   "description": "A crisp X flashes on your crosshair when a hit lands, bigger and red for the kill. Only shows what already happened. (From Versefall.)",
+   "settings": [
+    {
+     "id": "size",
+     "name": "Size",
+     "type": "number",
+     "default": 5,
+     "min": 3,
+     "max": 12,
+     "step": 0.5
+    },
+    {
+     "id": "time",
+     "name": "Shown for (ms)",
+     "type": "number",
+     "default": 260,
+     "min": 120,
+     "max": 600,
+     "step": 10
+    },
+    {
+     "id": "color",
+     "name": "Colour",
+     "type": "enum",
+     "default": "white",
+     "options": [
+      "white",
+      "accent",
+      "song"
+     ]
+    },
+    {
+     "id": "kills",
+     "name": "Red marker and ring on kills",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "kill-streak",
+   "name": "Kill Streak",
+   "category": "pvp",
+   "description": "Each kill drops a pill near the top: KILL, DOUBLE KILL, TRIPLE KILL and up, with who you got. (From Versefall.)",
+   "settings": [
+    {
+     "id": "size",
+     "name": "Size",
+     "type": "number",
+     "default": 1,
+     "min": 0.6,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "names",
+     "name": "Show who you got",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "playersOnly",
+     "name": "Players only",
+     "type": "bool",
+     "default": false
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "death-effect",
+   "name": "Death Effect",
+   "category": "visuals",
+   "description": "What you see when you die: Shattered Glass, Flatline, Ascension or Signal Lost, with matching sounds. (From Versefall.)",
+   "settings": [
+    {
+     "id": "effect",
+     "name": "Effect",
+     "type": "enum",
+     "default": "shattered",
+     "options": [
+      "shattered",
+      "flatline",
+      "ascension",
+      "signal",
+      "random"
+     ]
+    },
+    {
+     "id": "cracks",
+     "name": "Glass cracks (Shattered Glass)",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "colors",
+     "name": "Colours",
+     "type": "enum",
+     "default": "white",
+     "options": [
+      "white",
+      "accent",
+      "custom"
+     ]
+    },
+    {
+     "id": "color1",
+     "name": "Custom colour 1",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "color2",
+     "name": "Custom colour 2",
+     "type": "color",
+     "default": "#FF8A9FFF"
+    },
+    {
+     "id": "sounds",
+     "name": "Sounds",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "kill-effects-plus",
+   "name": "Kill Effects+",
+   "category": "visuals",
+   "description": "Cinematic kill effects: Shatter, Soul Rift, Thunderclap, Black Hole, Disintegrate, Judgement, Soul Spiral, Crystal Burst, Nova Ring or Ascend, with matching sounds. Only cosmetic. (From Versefall.)",
+   "settings": [
+    {
+     "id": "effect",
+     "name": "Effect",
+     "type": "enum",
+     "default": "shatter",
+     "options": [
+      "shatter",
+      "soul",
+      "thunder",
+      "blackhole",
+      "disintegrate",
+      "judgement",
+      "spiral",
+      "crystal",
+      "nova",
+      "ascend",
+      "random"
+     ]
+    },
+    {
+     "id": "colors",
+     "name": "Colours",
+     "type": "enum",
+     "default": "theme",
+     "options": [
+      "theme",
+      "white",
+      "custom",
+      "two"
+     ]
+    },
+    {
+     "id": "color1",
+     "name": "Custom colour 1",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "color2",
+     "name": "Custom colour 2",
+     "type": "color",
+     "default": "#FF8A9FFF"
+    },
+    {
+     "id": "amount",
+     "name": "Particle amount",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "flash",
+     "name": "Screen flash (Thunderclap)",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "playersOnly",
+     "name": "Players only",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "sounds",
+     "name": "Sounds",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "volume",
+     "name": "Volume",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "shader-esp",
+   "name": "Shader ESP",
+   "category": "visuals",
+   "description": "Players and mobs you can see get a shader look: gradient, glass, dark or aura fill with a bright edge. Only what is already visible, never through walls. (From Versefall.)",
+   "settings": [
+    {
+     "id": "targets",
+     "name": "Targets",
+     "type": "enum",
+     "default": "players",
+     "options": [
+      "players",
+      "mobs",
+      "both"
+     ]
+    },
+    {
+     "id": "self",
+     "name": "Also yourself (third person)",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "fill",
+     "name": "Fill",
+     "type": "enum",
+     "default": "gradient",
+     "options": [
+      "normal",
+      "gradient",
+      "glass",
+      "dark",
+      "aura"
+     ]
+    },
+    {
+     "id": "strength",
+     "name": "Fill strength",
+     "type": "number",
+     "default": 0.8,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "edge",
+     "name": "Bright edge",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "edgeStrength",
+     "name": "Edge strength",
+     "type": "number",
+     "default": 1.2,
+     "min": 0,
+     "max": 3,
+     "step": 0.05
+    },
+    {
+     "id": "colors",
+     "name": "Colours",
+     "type": "enum",
+     "default": "theme",
+     "options": [
+      "theme",
+      "custom",
+      "song"
+     ]
+    },
+    {
+     "id": "color1",
+     "name": "Custom colour 1",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "color2",
+     "name": "Custom colour 2",
+     "type": "color",
+     "default": "#FF8A9FFF"
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "shader-hands",
+   "name": "Shader Hands",
+   "category": "visuals",
+   "description": "Your first-person hand gets a shader look: gradient, glass, dark or aura with a bright edge. Held items keep their look. (From Versefall.)",
+   "settings": [
+    {
+     "id": "fill",
+     "name": "Fill",
+     "type": "enum",
+     "default": "aura",
+     "options": [
+      "normal",
+      "gradient",
+      "glass",
+      "dark",
+      "aura"
+     ]
+    },
+    {
+     "id": "strength",
+     "name": "Fill strength",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "edge",
+     "name": "Bright edge",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "edgeStrength",
+     "name": "Edge strength",
+     "type": "number",
+     "default": 1.4,
+     "min": 0,
+     "max": 3,
+     "step": 0.05
+    },
+    {
+     "id": "colors",
+     "name": "Colours",
+     "type": "enum",
+     "default": "theme",
+     "options": [
+      "theme",
+      "custom",
+      "song"
+     ]
+    },
+    {
+     "id": "color1",
+     "name": "Custom colour 1",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "color2",
+     "name": "Custom colour 2",
+     "type": "color",
+     "default": "#FF8A9FFF"
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "afterimages",
+   "name": "Afterimages",
+   "category": "visuals",
+   "description": "Glowing copies of the player model stay behind while you move and fade out. (From Versefall.)",
+   "settings": [
+    {
+     "id": "targets",
+     "name": "Targets",
+     "type": "enum",
+     "default": "self",
+     "options": [
+      "self",
+      "everyone"
+     ]
+    },
+    {
+     "id": "interval",
+     "name": "Every (s)",
+     "type": "number",
+     "default": 0.35,
+     "min": 0.05,
+     "max": 1.5,
+     "step": 0.05
+    },
+    {
+     "id": "life",
+     "name": "Fade time (s)",
+     "type": "number",
+     "default": 1,
+     "min": 0.2,
+     "max": 3,
+     "step": 0.05
+    },
+    {
+     "id": "opacity",
+     "name": "Opacity",
+     "type": "number",
+     "default": 0.95,
+     "min": 0.1,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "colors",
+     "name": "Colours",
+     "type": "enum",
+     "default": "theme",
+     "options": [
+      "theme",
+      "custom",
+      "song"
+     ]
+    },
+    {
+     "id": "color1",
+     "name": "Custom colour 1",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "color2",
+     "name": "Custom colour 2",
+     "type": "color",
+     "default": "#FF8A9FFF"
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "swing-trail",
+   "name": "Swing Trail",
+   "category": "visuals",
+   "description": "A glowing streak follows the tip of your sword or fist through each swing in first person. (From Versefall.)",
+   "settings": [
+    {
+     "id": "length",
+     "name": "Trail length (s)",
+     "type": "number",
+     "default": 0.2,
+     "min": 0.05,
+     "max": 0.6,
+     "step": 0.01
+    },
+    {
+     "id": "strength",
+     "name": "Strength",
+     "type": "number",
+     "default": 1,
+     "min": 0.1,
+     "max": 1.5,
+     "step": 0.05
+    },
+    {
+     "id": "whiten",
+     "name": "White core",
+     "type": "number",
+     "default": 0.85,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "glow",
+     "name": "Glow",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "colors",
+     "name": "Colours",
+     "type": "enum",
+     "default": "theme",
+     "options": [
+      "theme",
+      "custom",
+      "song"
+     ]
+    },
+    {
+     "id": "color1",
+     "name": "Custom colour 1",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "color2",
+     "name": "Custom colour 2",
+     "type": "color",
+     "default": "#FF8A9FFF"
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "aspect-ratio",
+   "name": "Aspect Ratio",
+   "category": "visuals",
+   "description": "Stretched resolution: the world is drawn in another aspect ratio (4:3, 5:4, 16:10 ...) and stretched to the window. The HUD stays sharp. (From Versefall.)",
+   "settings": [
+    {
+     "id": "ratio",
+     "name": "Ratio",
+     "type": "enum",
+     "default": "4:3",
+     "options": [
+      "4:3",
+      "5:4",
+      "16:10",
+      "3:2",
+      "1:1",
+      "21:9",
+      "custom"
+     ]
+    },
+    {
+     "id": "width",
+     "name": "Custom width",
+     "type": "number",
+     "default": 4,
+     "min": 1,
+     "max": 32,
+     "step": 0.5
+    },
+    {
+     "id": "height",
+     "name": "Custom height",
+     "type": "number",
+     "default": 3,
+     "min": 1,
+     "max": 32,
+     "step": 0.5
+    },
+    {
+     "id": "hand",
+     "name": "Stretch the hand too",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "glass-hud",
+   "name": "Glass HUD",
+   "category": "hud",
+   "description": "HUD elements with a background sit on frosted glass cards: a light sheen, a bright top edge and a soft shadow. (Style from Versefall.)",
+   "settings": [
+    {
+     "id": "tint",
+     "name": "Background colour",
+     "type": "number",
+     "default": 0.35,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "frost",
+     "name": "Frost",
+     "type": "number",
+     "default": 0.6,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "shadow",
+     "name": "Shadow",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "headless",
+   "name": "Headless & Bone Leg",
+   "category": "cosmetics",
+   "description": "Go headless and swap a leg for a glowing bone spike. Only a look: your hitbox stays the same. Own design. (Idea from Versefall.)",
+   "settings": [
+    {
+     "id": "self",
+     "name": "On yourself (third person)",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "others",
+     "name": "Preview on other players (only you see it)",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "headless",
+     "name": "Headless",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "hideHelmets",
+     "name": "Also hide helmets, skulls and pumpkins",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "bone",
+     "name": "Bone leg",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "leg",
+     "name": "Leg",
+     "type": "enum",
+     "default": "right",
+     "options": [
+      "right",
+      "left",
+      "both"
+     ]
+    },
+    {
+     "id": "length",
+     "name": "Bone length",
+     "type": "number",
+     "default": 1,
+     "min": 0.6,
+     "max": 1.3,
+     "step": 0.05
+    },
+    {
+     "id": "thickness",
+     "name": "Thickness",
+     "type": "number",
+     "default": 1,
+     "min": 0.6,
+     "max": 1.5,
+     "step": 0.05
+    },
+    {
+     "id": "hip",
+     "name": "Hip colour",
+     "type": "color",
+     "default": "#FF1C1C28"
+    },
+    {
+     "id": "tip",
+     "name": "Tip colour",
+     "type": "color",
+     "default": "#FF6EB6FF"
+    },
+    {
+     "id": "glow",
+     "name": "Tip glow",
+     "type": "number",
+     "default": 0.3,
+     "min": 0,
+     "max": 1,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "head-wear",
+   "name": "Head Wear",
+   "category": "cosmetics",
+   "description": "Something on your head in third person: horns with fire between them, a cone hat, a crown or a halo. Own 3D models. (Idea from Versefall.)",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Style",
+     "type": "enum",
+     "default": "horns",
+     "options": [
+      "horns",
+      "cone",
+      "crown",
+      "halo"
+     ]
+    },
+    {
+     "id": "self",
+     "name": "On yourself (third person)",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "others",
+     "name": "Preview on other players (only you see it)",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "size",
+     "name": "Size",
+     "type": "number",
+     "default": 1,
+     "min": 0.6,
+     "max": 1.6,
+     "step": 0.05
+    },
+    {
+     "id": "opacity",
+     "name": "Opacity (cone, crown, halo)",
+     "type": "number",
+     "default": 0.85,
+     "min": 0.1,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "theme",
+     "name": "Theme colours",
+     "type": "bool",
+     "default": false
+    },
+    {
+     "id": "color1",
+     "name": "Colour (horns, cone tip, halo)",
+     "type": "color",
+     "default": "#FFFF1500"
+    },
+    {
+     "id": "color2",
+     "name": "Second colour (cone brim)",
+     "type": "color",
+     "default": "#FF7A55BC"
+    },
+    {
+     "id": "fireOn",
+     "name": "Fire between the horns",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "fire",
+     "name": "Fire colour",
+     "type": "color",
+     "default": "#FFFF5900"
+    },
+    {
+     "id": "fireCore",
+     "name": "Fire core colour",
+     "type": "color",
+     "default": "#FFFFDD00"
+    },
+    {
+     "id": "fireSize",
+     "name": "Fire size",
+     "type": "number",
+     "default": 1,
+     "min": 0.5,
+     "max": 1.6,
+     "step": 0.05
+    },
+    {
+     "id": "fireHeat",
+     "name": "Fire speed",
+     "type": "number",
+     "default": 1,
+     "min": 0.5,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "radius",
+     "name": "Cone brim radius",
+     "type": "number",
+     "default": 0.6,
+     "min": 0.25,
+     "max": 1,
+     "step": 0.05
+    },
+    {
+     "id": "height",
+     "name": "Cone height",
+     "type": "number",
+     "default": 0.3,
+     "min": 0.1,
+     "max": 0.7,
+     "step": 0.05
+    },
+    {
+     "id": "offset",
+     "name": "Cone height above the head",
+     "type": "number",
+     "default": 0.04,
+     "min": 0,
+     "max": 0.5,
+     "step": 0.01
+    },
+    {
+     "id": "outline",
+     "name": "Cone brim outline",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "coin-pets",
+   "name": "Coin Pets",
+   "category": "cosmetics",
+   "description": "Spinning coins circle you with a sparkle trail. Plain coins with a star, no currency logos. (Idea from Versefall.)",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Coins",
+     "type": "enum",
+     "default": "gold",
+     "options": [
+      "gold",
+      "silver",
+      "rose",
+      "mixed",
+      "theme"
+     ]
+    },
+    {
+     "id": "count",
+     "name": "How many",
+     "type": "number",
+     "default": 4,
+     "min": 1,
+     "max": 12,
+     "step": 1
+    },
+    {
+     "id": "size",
+     "name": "Size",
+     "type": "number",
+     "default": 1.3,
+     "min": 0.5,
+     "max": 2.5,
+     "step": 0.05
+    },
+    {
+     "id": "radius",
+     "name": "Distance (blocks)",
+     "type": "number",
+     "default": 1.2,
+     "min": 0.6,
+     "max": 3,
+     "step": 0.05
+    },
+    {
+     "id": "speed",
+     "name": "Orbit speed",
+     "type": "number",
+     "default": 1,
+     "min": 0,
+     "max": 3,
+     "step": 0.05
+    },
+    {
+     "id": "sparkles",
+     "name": "Sparkle trail",
+     "type": "bool",
+     "default": true
+    },
+    {
+     "id": "firstPerson",
+     "name": "Also in first person",
+     "type": "bool",
+     "default": true
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "comet",
+   "name": "Comet",
+   "category": "cosmetics",
+   "description": "A glowing comet circles above your head and leaves a trail in the air behind it. (From Versefall.)",
+   "settings": [
+    {
+     "id": "colors",
+     "name": "Colour",
+     "type": "enum",
+     "default": "theme",
+     "options": [
+      "theme",
+      "song",
+      "white",
+      "rainbow",
+      "custom"
+     ]
+    },
+    {
+     "id": "color",
+     "name": "Custom colour",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "size",
+     "name": "Size",
+     "type": "number",
+     "default": 1,
+     "min": 0.5,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "speed",
+     "name": "Speed",
+     "type": "number",
+     "default": 1,
+     "min": 0.3,
+     "max": 2.5,
+     "step": 0.05
+    },
+    {
+     "id": "firstPerson",
+     "name": "Also in first person",
+     "type": "bool",
+     "default": false
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "target-marker",
+   "name": "Target Marker",
+   "category": "pvp",
+   "description": "Marks the one you last hit while you can see them: souls circling, a ring sliding up their body or arcs at their feet. Never through walls. (From Versefall.)",
+   "settings": [
+    {
+     "id": "style",
+     "name": "Style",
+     "type": "enum",
+     "default": "souls",
+     "options": [
+      "souls",
+      "ring",
+      "halo"
+     ]
+    },
+    {
+     "id": "colors",
+     "name": "Colour",
+     "type": "enum",
+     "default": "theme",
+     "options": [
+      "theme",
+      "song",
+      "white",
+      "rainbow",
+      "custom"
+     ]
+    },
+    {
+     "id": "color",
+     "name": "Custom colour",
+     "type": "color",
+     "default": "#FF65CFFF"
+    },
+    {
+     "id": "size",
+     "name": "Size",
+     "type": "number",
+     "default": 1,
+     "min": 0.5,
+     "max": 2,
+     "step": 0.05
+    },
+    {
+     "id": "speed",
+     "name": "Speed",
+     "type": "number",
+     "default": 1,
+     "min": 0.3,
+     "max": 2.5,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "area-titles",
+   "name": "Area Titles",
+   "category": "hud",
+   "description": "Walking into a new biome fades its name in near the top of the screen, like a game announcing a new area. (From Versefall.)",
+   "settings": [
+    {
+     "id": "size",
+     "name": "Size",
+     "type": "number",
+     "default": 1,
+     "min": 0.6,
+     "max": 2,
+     "step": 0.05
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "item-feed",
+   "name": "Item Feed",
+   "category": "hud",
+   "description": "A pill slides in on the right whenever items land in your inventory, or leave it: the item, how many and its name. (From Versefall.)",
+   "settings": [
+    {
+     "id": "time",
+     "name": "Shown for (s)",
+     "type": "number",
+     "default": 3,
+     "min": 1,
+     "max": 8,
+     "step": 0.5
+    },
+    {
+     "id": "max",
+     "name": "At most",
+     "type": "number",
+     "default": 5,
+     "min": 1,
+     "max": 10,
+     "step": 1
+    },
+    {
+     "id": "removed",
+     "name": "Also items that leave",
+     "type": "bool",
+     "default": false
+    }
+   ],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  },
+  {
+   "id": "static-hands",
+   "name": "Static Hands",
+   "category": "visuals",
+   "description": "Your hands and held item stay still when you look around, instead of swaying behind the mouse. (From Versefall.)",
+   "settings": [],
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "key": {
+  "sounds": [
+   {
+    "name": "airclient:keys/key_1",
+    "volume": 1
+   },
+   {
+    "name": "airclient:keys/key_2",
+    "volume": 1
+   },
+   {
+    "name": "airclient:keys/key_3",
+    "volume": 1
+   },
+   {
+    "name": "airclient:keys/key_4",
+    "volume": 1
+   },
+   {
+    "name": "airclient:keys/key_5",
+    "volume": 1
+   },
+   {
+    "name": "airclient:keys/key_6",
+    "volume": 1
+   },
+   {
+    "name": "airclient:keys/key_7",
+    "volume": 1
+   },
+   {
+    "name": "airclient:keys/key_8",
+    "volume": 1
+   },
+   {
+    "name": "airclient:keys/key_9",
+    "volume": 1
+   }
+  ]
+ }
+}

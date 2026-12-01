@@ -1,0 +1,34 @@
+{
+ "format": 1,
+ "name": "Custom",
+ "description": "Your own setup.",
+ "modules": {
+  "fps": {
+   "enabled": true
+  },
+  "ping": {
+   "enabled": true
+  },
+  "cps": {
+   "enabled": true
+  },
+  "keystrokes": {
+   "enabled": true
+  },
+  "coordinates": {
+   "enabled": true
+  },
+  "armor-status": {
+   "enabled": true
+  },
+  "potion-effects": {
+   "enabled": true
+  },
+  "hit-particles": {
+   "enabled": true
+  },
+  "watermark": {
+   "enabled": true
+  }
+ }
+}

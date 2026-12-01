@@ -1,0 +1,19 @@
+{
+ "model": {
+  "type": "minecraft:composite",
+  "models": [
+   {
+    "type": "minecraft:model",
+    "model": "airclient:item/knife_held_a_stone"
+   },
+   {
+    "type": "minecraft:model",
+    "model": "airclient:item/knife_held_blade_stone"
+   },
+   {
+    "type": "minecraft:model",
+    "model": "airclient:item/knife_held_b_stone"
+   }
+  ]
+ }
+}

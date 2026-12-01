@@ -1,0 +1,49 @@
+{
+ "format": 1,
+ "name": "UHC",
+ "description": "Long games: coordinates, durability, effects, clock.",
+ "modules": {
+  "fps": {
+   "enabled": true
+  },
+  "ping": {
+   "enabled": true
+  },
+  "coordinates": {
+   "enabled": true
+  },
+  "compass": {
+   "enabled": true
+  },
+  "clock": {
+   "enabled": true
+  },
+  "armor-status": {
+   "enabled": true
+  },
+  "potion-effects": {
+   "enabled": true
+  },
+  "durability": {
+   "enabled": true
+  },
+  "arrow-counter": {
+   "enabled": true
+  },
+  "target-hud": {
+   "enabled": true
+  },
+  "kill-counter": {
+   "enabled": true
+  },
+  "hit-particles": {
+   "enabled": true
+  },
+  "fullbright": {
+   "enabled": true
+  },
+  "watermark": {
+   "enabled": true
+  }
+ }
+}

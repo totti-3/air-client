@@ -1,0 +1,52 @@
+{
+ "format": 1,
+ "name": "Bedwars",
+ "description": "Bridging and fights: blocks, CPS, keystrokes, armor.",
+ "modules": {
+  "fps": {
+   "enabled": true
+  },
+  "ping": {
+   "enabled": true
+  },
+  "cps": {
+   "enabled": true
+  },
+  "keystrokes": {
+   "enabled": true
+  },
+  "block-counter": {
+   "enabled": true
+  },
+  "armor-status": {
+   "enabled": true
+  },
+  "potion-effects": {
+   "enabled": true
+  },
+  "combo-counter": {
+   "enabled": true
+  },
+  "target-hud": {
+   "enabled": true
+  },
+  "hit-particles": {
+   "enabled": true
+  },
+  "kill-effects": {
+   "enabled": true
+  },
+  "crosshair": {
+   "enabled": true
+  },
+  "hit-color": {
+   "enabled": true
+  },
+  "fullbright": {
+   "enabled": true
+  },
+  "watermark": {
+   "enabled": true
+  }
+ }
+}

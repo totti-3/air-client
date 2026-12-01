@@ -1,0 +1,76 @@
+{
+  "name": "air-client-launcher",
+  "productName": "Air Client",
+  "version": "0.1.0",
+  "description": "Air Client",
+  "author": "Air Client",
+  "private": true,
+  "main": "dist/main.js",
+  "scripts": {
+    "build:main": "esbuild backend/main.ts backend/preload.ts --bundle --platform=node --format=cjs --external:electron --outdir=dist --sourcemap",
+    "build:ui": "vite build",
+    "build": "npm run build:main && npm run build:ui",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "start": "npm run build && electron .",
+    "dev:ui": "vite",
+    "test": "esbuild scripts/selftest.ts --bundle --platform=node --format=cjs --outfile=dist/selftest.js --log-level=warning && node dist/selftest.js",
+    "dist": "npm run build && electron-builder --win portable",
+    "icon": "electron scripts/make-icon.cjs",
+    "dist:msi": "npm run build && node scripts/build-msi.cjs"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16"
+  },
+  "devDependencies": {
+    "@types/adm-zip": "^0.5.7",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8",
+    "esbuild": "^0.24.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  },
+  "build": {
+    "appId": "gg.airclient.launcher",
+    "productName": "Air Client",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "resources",
+        "to": "."
+      },
+      {
+        "from": "../shared",
+        "to": "shared"
+      }
+    ],
+    "win": {
+      "target": "portable",
+      "icon": "resources/icon.png"
+    },
+    "portable": {
+      "artifactName": "AirClient-${version}-portable.exe"
+    },
+    "msi": {
+      "artifactName": "AirClient-${version}-setup.msi",
+      "oneClick": false,
+      "perMachine": false,
+      "runAfterFinish": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Air Client",
+      "warningsAsErrors": false
+    }
+  }
+}

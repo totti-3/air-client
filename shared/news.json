@@ -1,0 +1,53 @@
+{
+  "announcements": [
+    {
+      "title": "Air Client is open source",
+      "date": "2026-12-01",
+      "body": "The launcher and the mod are now open source under the MIT licence. Air Client 0.1.0 runs on Minecraft 26.3 and 1.21.11 with all 136 modules; 26.2 is no longer supported."
+    },
+    {
+      "title": "Air Client 0.1.0 - first build",
+      "date": "2026-11-12",
+      "body": "The launcher and the Air Client mod for Minecraft 1.21.11, 26.2 and 26.3 are here. 65 modules, the Air HUD editor, the PvP visual effects engine and Modrinth Hub are included."
+    },
+    {
+      "title": "Sign in with a Microsoft link",
+      "date": "2026-11-12",
+      "body": "Accounts > Login with Microsoft opens the Microsoft sign-in page. After signing in, copy the address of the empty page and paste it into Air Client. No setup needed."
+    }
+  ],
+  "changelog": [
+    {
+      "version": "0.1.0",
+      "date": "2026-11-12",
+      "changes": [
+        "Change the key that opens the module menu: in game with the keyboard button next to AIR CLIENT, or in the launcher under Settings > Controls (with a warning when a module uses the same key)",
+        "26.3: the in-game module menu runs smoothly again - it was drawing about 19,000 shapes per frame, now under 1,000 with the same look",
+        "Launcher: the Cosmetics previews (particle auras, kill effects) run smoothly again - glows are pre-rendered, previews pause when scrolled away and run at 40 fps",
+        "New look: the in-game module menu has smooth fonts, category icons with counters, glowing cards, an animated rim and backdrop; the launcher has an icon rail, an animated night-sky home screen with a big launch button, and glass cards everywhere",
+        "26.3: create your own profiles in-game - module menu > profile button > + New profile (starts as a copy of your current settings), plus rename, duplicate and delete. The launcher (Modules > Profiles) uses the same files",
+        "26.3: from Versefall 1.4 - Headless & Bone Leg, Head Wear (horns with fire, cone hat, crown, halo), Coin Pets, Comet, Target Marker, Area Titles, Item Feed, Static Hands and four new kill effects (Soul Spiral, Crystal Burst, Nova Ring, Ascend)",
+        "26.3: rest of Versefall - Kill Effects+ (Shatter, Soul Rift, Thunderclap, Black Hole, Disintegrate, Judgement), Shader ESP (visible players and mobs only), Shader Hands, Afterimages, Swing Trail, Aspect Ratio (stretched resolution) and Glass HUD",
+        "26.3: visuals from Versefall - 3D lyrics around you, four new skies (Northern, Starfall, Storm, Black Hole), Title Drop, Lyric Pulse, Song Progress, Album Glow, Music Notes, Visualizer, Hit Markers, Kill Streak and four death effects",
+        "26.3: knives remodelled in high detail (smooth outlines, bevels, skeleton handles, real holes), four new finishes, draw animations and better tricks for every knife",
+        "26.3: lyrics look like a music edit - words pop in one by one, style presets, shouted words stand out, sparks, lines placed around you, and a smarter song search",
+        "26.3: lyrics can now float in the world ahead of you, line by line, with 14 fonts, text effects and animations",
+        "26.3: Lyrics - synced lyrics of the song playing in Spotify or any Windows media player, with word-by-word highlighting where lrclib.net has word timing; Discord Presence through the Discord app on your PC, shown as Air Client with its logo",
+        "26.3: second visual wave with 14 more modules - Hand Animations, Sword Inspect, Low Fire, Fog Control, Biome Ambience, Constellations, Money Rain, Menu Sounds, Name Changer, Skin Changer (PNG or username), Enchant Glint colors, Depth of Field, Sun Rays and Pets",
+        "26.3: visual pack with 28 new modules - Viewmodel, Low Shield, Low Axe, Small Sword, Totem Size, Swing Speed, Camera Motion, Jump Circles, Landing FX, Footsteps, Player Trails, Totem Particles, Explosion FX, World Effects, Shooting Stars, Storm, No Clouds, Clear Water, No Particles, Item Physics, Attack Indicator, Experience Bar, Shulker Preview, Waypoints, Auto Reconnect, Creamy Keys, Halo and China Hat",
+        "26.3: knife hit animations (slash, stab, chop, double, backstab), knife tricks and hits in third person with a proper grip, Hitboxes, Toggle Sprint, Spotify buttons while the chat is open, shaders stay on with the HUD hidden (F1)",
+        "26.3: in-game cosmetic editor (module menu > Cosmetics), eight new kill effects (Thunder, Vortex, Black Hole, Firework, Shatter, Galaxy, Pillar, Soul) and a much cheaper effect renderer",
+        "26.3: butterfly knife built from a blade and two handles that swing separately (flick, fan, twirl, flick open when drawn), Glass Player module, 13 new emotes with a paged emote wheel, Zoom and Freelook switched back on in existing profiles",
+        "26.3: shader sky and mirror reflections on wet ground, butterfly / karambit / bayonet knives with finishes and tricks, emote wheel, feathered wings",
+        "26.3: Air Shaders pipeline, wings, emotes, knife model for swords, Spotify album covers, Freelook fix",
+        "New: Zoom, Freelook, Motion Blur, Atmosphere, Custom Sky, Block Outlines, Spotify Overlay, Custom Crosshair Maker, free capes, client brand AIR",
+        "Launcher: Vanilla, Fabric, Forge, NeoForge, Quilt and Air Client installations, each in its own directory",
+        "Launcher: verified downloads with pause, resume, retry and repair",
+        "Modrinth Hub: mods, resource packs, shaders, datapacks, modpacks and plugins with dependency resolution",
+        "Air Client mod: 65 modules across PvP, Visuals, HUD, Performance and Cosmetics",
+        "Air Client mod: in-game module menu (Right Shift) and HUD editor",
+        "Air Profiles: Bedwars, Practice, SkyWars, UHC, Survival, Minimal and Custom, with import, export and share codes"
+      ]
+    }
+  ]
+}

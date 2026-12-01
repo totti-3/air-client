@@ -1,0 +1,15 @@
+pluginManagement {
+	repositories {
+		maven { name = 'Fabric'; url = 'https://maven.fabricmc.net/' }
+		mavenCentral()
+		gradlePluginPortal()
+	}
+}
+rootProject.name = 'airclient'
+// One Gradle project per supported Minecraft version. All of them compile the
+// same shared sources plus a small version-specific compat layer.
+['1.21.11', '26.3'].each { v ->
+	def name = 'mc' + v.replace('.', '_')
+	include name
+	project(":${name}").projectDir = file("versions/${v}")
+}

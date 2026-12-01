@@ -1,0 +1,796 @@
+{
+ "format": 1,
+ "slots": [
+  "particles",
+  "kill",
+  "cape",
+  "wings",
+  "emote"
+ ],
+ "cosmetics": [
+  {
+   "id": "aura-breeze",
+   "name": "Breeze",
+   "description": "Soft blue wisps drifting around you.",
+   "slot": "particles",
+   "availability": "free",
+   "preview": {
+    "style": "orbit",
+    "color1": "#FF65CFFF",
+    "color2": "#FF8A9FFF"
+   }
+  },
+  {
+   "id": "aura-ember",
+   "name": "Ember",
+   "description": "Rising sparks in warm colors.",
+   "slot": "particles",
+   "availability": "free",
+   "preview": {
+    "style": "rise",
+    "color1": "#FFFFD166",
+    "color2": "#FFFF5C7A"
+   }
+  },
+  {
+   "id": "aura-halo",
+   "name": "Halo",
+   "description": "A slow ring above your head.",
+   "slot": "particles",
+   "availability": "free",
+   "preview": {
+    "style": "halo",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "aura-storm",
+   "name": "Storm",
+   "description": "Fast streaks circling your body.",
+   "slot": "particles",
+   "availability": "free",
+   "preview": {
+    "style": "helix",
+    "color1": "#FF8A9FFF",
+    "color2": "#FFB4F0FF"
+   }
+  },
+  {
+   "id": "aura-hearts",
+   "name": "Hearts",
+   "description": "Floating hearts.",
+   "slot": "particles",
+   "availability": "free",
+   "preview": {
+    "style": "hearts",
+    "color1": "#FFFF5C7A",
+    "color2": "#FFFFB3C1"
+   }
+  },
+  {
+   "id": "kill-nova",
+   "name": "Nova",
+   "description": "Kill effect preset: star nova with rings.",
+   "slot": "kill",
+   "availability": "free",
+   "preview": {
+    "style": "nova",
+    "color1": "#FF65CFFF",
+    "color2": "#FF8A9FFF"
+   },
+   "applies": {
+    "module": "kill-effects",
+    "settings": {
+     "style": "nova",
+     "color1": "#FF65CFFF",
+     "color2": "#FF8A9FFF",
+     "shape": "star"
+    }
+   }
+  },
+  {
+   "id": "kill-inferno",
+   "name": "Inferno",
+   "description": "Kill effect preset: fiery burst.",
+   "slot": "kill",
+   "availability": "free",
+   "preview": {
+    "style": "burst",
+    "color1": "#FFFFD166",
+    "color2": "#FFFF5C7A"
+   },
+   "applies": {
+    "module": "kill-effects",
+    "settings": {
+     "style": "burst",
+     "color1": "#FFFFD166",
+     "color2": "#FFFF5C7A",
+     "shape": "spark"
+    }
+   }
+  },
+  {
+   "id": "kill-party",
+   "name": "Party",
+   "description": "Kill effect preset: confetti.",
+   "slot": "kill",
+   "availability": "free",
+   "preview": {
+    "style": "confetti",
+    "color1": "#FF65CFFF",
+    "color2": "#FFFFD166"
+   },
+   "applies": {
+    "module": "kill-effects",
+    "settings": {
+     "style": "confetti",
+     "color1": "#FF65CFFF",
+     "color2": "#FFFFD166",
+     "shape": "square"
+    }
+   }
+  },
+  {
+   "id": "kill-thunder",
+   "name": "Thunder",
+   "description": "Kill effect preset: A lightning bolt strikes the spot.",
+   "slot": "kill",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "lightning",
+    "color1": "#FFB4F0FF",
+    "color2": "#FF8A9FFF"
+   },
+   "applies": {
+    "module": "kill-effects",
+    "settings": {
+     "style": "lightning",
+     "color1": "#FFB4F0FF",
+     "color2": "#FF8A9FFF",
+     "shape": "spark",
+     "sound": "thunder"
+    }
+   }
+  },
+  {
+   "id": "kill-vortex",
+   "name": "Vortex",
+   "description": "Kill effect preset: Particles swirl in and up.",
+   "slot": "kill",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "vortex",
+    "color1": "#FF65CFFF",
+    "color2": "#FF5CE6A1"
+   },
+   "applies": {
+    "module": "kill-effects",
+    "settings": {
+     "style": "vortex",
+     "color1": "#FF65CFFF",
+     "color2": "#FF5CE6A1",
+     "shape": "circle",
+     "sound": "beacon"
+    }
+   }
+  },
+  {
+   "id": "kill-blackhole",
+   "name": "Black Hole",
+   "description": "Kill effect preset: Everything falls into one point, then bursts.",
+   "slot": "kill",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "blackhole",
+    "color1": "#FFB07CFF",
+    "color2": "#FF3A1D6E"
+   },
+   "applies": {
+    "module": "kill-effects",
+    "settings": {
+     "style": "blackhole",
+     "color1": "#FFB07CFF",
+     "color2": "#FF3A1D6E",
+     "shape": "circle",
+     "sound": "wither"
+    }
+   }
+  },
+  {
+   "id": "kill-firework",
+   "name": "Firework",
+   "description": "Kill effect preset: A rocket climbs and bursts overhead.",
+   "slot": "kill",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "firework",
+    "color1": "#FFFF5C7A",
+    "color2": "#FFFFD166"
+   },
+   "applies": {
+    "module": "kill-effects",
+    "settings": {
+     "style": "firework",
+     "color1": "#FFFF5C7A",
+     "color2": "#FFFFD166",
+     "shape": "star",
+     "sound": "firework"
+    }
+   }
+  },
+  {
+   "id": "kill-shatter",
+   "name": "Shatter",
+   "description": "Kill effect preset: Shards fly apart like breaking glass.",
+   "slot": "kill",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "shatter",
+    "color1": "#FFBFE9FF",
+    "color2": "#FF65CFFF"
+   },
+   "applies": {
+    "module": "kill-effects",
+    "settings": {
+     "style": "shatter",
+     "color1": "#FFBFE9FF",
+     "color2": "#FF65CFFF",
+     "shape": "square",
+     "sound": "chime"
+    }
+   }
+  },
+  {
+   "id": "kill-galaxy",
+   "name": "Galaxy",
+   "description": "Kill effect preset: A turning disc of stars.",
+   "slot": "kill",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "galaxy",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF8A9FFF"
+   },
+   "applies": {
+    "module": "kill-effects",
+    "settings": {
+     "style": "galaxy",
+     "color1": "#FFFFFFFF",
+     "color2": "#FF8A9FFF",
+     "shape": "star",
+     "sound": "chime"
+    }
+   }
+  },
+  {
+   "id": "kill-pillar",
+   "name": "Pillar",
+   "description": "Kill effect preset: A column of light with climbing rings.",
+   "slot": "kill",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "pillar",
+    "color1": "#FFFFD166",
+    "color2": "#FFFFFFFF"
+   },
+   "applies": {
+    "module": "kill-effects",
+    "settings": {
+     "style": "pillar",
+     "color1": "#FFFFD166",
+     "color2": "#FFFFFFFF",
+     "shape": "circle",
+     "sound": "beacon"
+    }
+   }
+  },
+  {
+   "id": "kill-soul",
+   "name": "Soul",
+   "description": "Kill effect preset: Slow wisps drifting upwards.",
+   "slot": "kill",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "soul",
+    "color1": "#FF5CE6A1",
+    "color2": "#FF65CFFF"
+   },
+   "applies": {
+    "module": "kill-effects",
+    "settings": {
+     "style": "soul",
+     "color1": "#FF5CE6A1",
+     "color2": "#FF65CFFF",
+     "shape": "circle",
+     "sound": "bell"
+    }
+   }
+  },
+  {
+   "id": "cape-breeze",
+   "name": "Breeze",
+   "description": "Dark blue fading into Air blue. Visible to you; other players only see capes they have themselves.",
+   "slot": "cape",
+   "availability": "free",
+   "texture": "breeze",
+   "preview": {
+    "style": "cape",
+    "color1": "#FF65CFFF",
+    "color2": "#FF8A9FFF"
+   }
+  },
+  {
+   "id": "cape-midnight",
+   "name": "Midnight",
+   "description": "Night sky with stars. Visible to you; other players only see capes they have themselves.",
+   "slot": "cape",
+   "availability": "free",
+   "texture": "midnight",
+   "preview": {
+    "style": "cape",
+    "color1": "#FF65CFFF",
+    "color2": "#FF8A9FFF"
+   }
+  },
+  {
+   "id": "cape-ember",
+   "name": "Ember",
+   "description": "Deep red into gold. Visible to you; other players only see capes they have themselves.",
+   "slot": "cape",
+   "availability": "free",
+   "texture": "ember",
+   "preview": {
+    "style": "cape",
+    "color1": "#FF65CFFF",
+    "color2": "#FF8A9FFF"
+   }
+  },
+  {
+   "id": "cape-aurora",
+   "name": "Aurora",
+   "description": "Purple and green northern lights. Visible to you; other players only see capes they have themselves.",
+   "slot": "cape",
+   "availability": "free",
+   "texture": "aurora",
+   "preview": {
+    "style": "cape",
+    "color1": "#FF65CFFF",
+    "color2": "#FF8A9FFF"
+   }
+  },
+  {
+   "id": "cape-mono",
+   "name": "Mono",
+   "description": "Clean white with a black logo. Visible to you; other players only see capes they have themselves.",
+   "slot": "cape",
+   "availability": "free",
+   "texture": "mono",
+   "preview": {
+    "style": "cape",
+    "color1": "#FF65CFFF",
+    "color2": "#FF8A9FFF"
+   }
+  },
+  {
+   "id": "wings-angel",
+   "name": "Angel",
+   "description": "White feathered wings. Visible to you only.",
+   "slot": "wings",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "texture": "angel",
+   "preview": {
+    "style": "wings",
+    "color1": "#FF65CFFF",
+    "color2": "#FF8A9FFF"
+   }
+  },
+  {
+   "id": "wings-zephyr",
+   "name": "Zephyr",
+   "description": "Feathers fading into Air blue. Visible to you only.",
+   "slot": "wings",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "texture": "zephyr",
+   "preview": {
+    "style": "wings",
+    "color1": "#FF65CFFF",
+    "color2": "#FF8A9FFF"
+   }
+  },
+  {
+   "id": "wings-dragon",
+   "name": "Dragon",
+   "description": "Dark red membrane wings. Visible to you only.",
+   "slot": "wings",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "texture": "dragon",
+   "preview": {
+    "style": "wings",
+    "color1": "#FF65CFFF",
+    "color2": "#FF8A9FFF"
+   }
+  },
+  {
+   "id": "wings-void",
+   "name": "Void",
+   "description": "Starry night wings. Visible to you only.",
+   "slot": "wings",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "texture": "void",
+   "preview": {
+    "style": "wings",
+    "color1": "#FF65CFFF",
+    "color2": "#FF8A9FFF"
+   }
+  },
+  {
+   "id": "emote-wave",
+   "name": "Wave",
+   "description": "A friendly wave. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-dab",
+   "name": "Dab",
+   "description": "The classic. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-clap",
+   "name": "Clap",
+   "description": "Applause. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-salute",
+   "name": "Salute",
+   "description": "Hand to the head. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-tpose",
+   "name": "T-Pose",
+   "description": "Assert dominance. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-jacks",
+   "name": "Jumping Jacks",
+   "description": "Arms and legs out and in. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-dance",
+   "name": "Dance",
+   "description": "Arms up, legs moving. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-shrug",
+   "name": "Shrug",
+   "description": "No idea. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-facepalm",
+   "name": "Facepalm",
+   "description": "Hand to the face. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-point",
+   "name": "Point",
+   "description": "Over there. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-bow",
+   "name": "Bow",
+   "description": "A deep bow. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-cheer",
+   "name": "Cheer",
+   "description": "Both fists pumping. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-floss",
+   "name": "Floss",
+   "description": "Arms swing, hips go the other way. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-flex",
+   "name": "Flex",
+   "description": "Show the muscles. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-zombie",
+   "name": "Zombie",
+   "description": "Arms out, head tilted. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-headbang",
+   "name": "Headbang",
+   "description": "Rock on. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-guitar",
+   "name": "Air Guitar",
+   "description": "Shredding. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-think",
+   "name": "Think",
+   "description": "Hand on the chin. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-robot",
+   "name": "Robot",
+   "description": "Stiff, angular moves. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  },
+  {
+   "id": "emote-disco",
+   "name": "Disco",
+   "description": "Point up, point down. Played with the Emotes module key (default B). Visible to you only.",
+   "slot": "emote",
+   "availability": "free",
+   "versions": [
+    "1.21.11",
+    "26.3"
+   ],
+   "preview": {
+    "style": "emote",
+    "color1": "#FFFFFFFF",
+    "color2": "#FF65CFFF"
+   }
+  }
+ ]
+}

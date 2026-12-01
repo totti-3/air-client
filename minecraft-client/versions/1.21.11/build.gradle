@@ -1,0 +1,16 @@
+plugins {
+	id 'net.fabricmc.fabric-loom-remap' version "${loom_version}"
+}
+
+ext.mc = '1.21.11'
+ext.javaRelease = 21
+// source folders compiled in addition to src/shared
+ext.dirs = ['compat121', 'pre263']
+
+dependencies {
+	minecraft "com.mojang:minecraft:1.21.11"
+	// Mojang's official names, so the shared sources read the same as on 26.x
+	mappings loom.officialMojangMappings()
+	modImplementation "net.fabricmc:fabric-loader:${loader_version}"
+	modImplementation "net.fabricmc.fabric-api:fabric-api:0.141.6+1.21.11"
+}

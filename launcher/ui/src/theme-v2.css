@@ -1,0 +1,390 @@
+/* ───────────────────────── Air Client v2 look ─────────────────────────
+   Icon rail, aurora background, glass cards and a big glowing launch button.
+   Loaded after styles.css and only overrides it. */
+:root {
+  --radius: 12px;
+  --radius-sm: 9px;
+  --card: rgba(18, 23, 34, 0.94);
+  --card-hover: rgba(26, 33, 48, 0.96);
+  --line: rgba(255, 255, 255, 0.07);
+}
+body {
+  background: #05070d;
+}
+.app {
+  grid-template-columns: 76px 1fr;
+  grid-template-rows: 42px 1fr;
+}
+.titlebar {
+  grid-column: 2 / -1;
+  background: rgba(5, 7, 13, 0.55);
+  backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--line);
+}
+.titlebar .tb-title {
+  left: 18px;
+  font-size: 11.5px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.titlebar .tb-title b {
+  color: var(--text);
+  font-weight: 800;
+}
+.titlebar .tb-title i {
+  font-style: normal;
+  color: var(--accent);
+  margin: 0 6px;
+}
+.titlebar button {
+  height: 41px;
+}
+
+/* the icon rail */
+.sidebar {
+  grid-row: 1 / -1;
+  grid-column: 1;
+  background: linear-gradient(180deg, rgba(10, 13, 22, 0.96), rgba(6, 8, 14, 0.96));
+  border-right: 1px solid var(--line);
+  padding: 12px 0;
+  align-items: center;
+  gap: 4px;
+  overflow: visible;
+  z-index: 6;
+}
+.main {
+  grid-column: 2;
+  grid-row: 2;
+}
+.brand {
+  padding: 2px 0 14px;
+  filter: drop-shadow(0 0 12px rgba(101, 207, 255, 0.45));
+}
+.nav-item {
+  width: 48px;
+  height: 44px;
+  padding: 0;
+  justify-content: center;
+  border-radius: 14px;
+  transition: background 0.2s var(--ease), color 0.2s var(--ease), transform 0.15s var(--ease);
+}
+.nav-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+  transform: translateY(-1px);
+}
+.nav-item.active {
+  background: linear-gradient(135deg, rgba(101, 207, 255, 0.2), rgba(138, 159, 255, 0.14));
+  box-shadow: inset 0 0 0 1px rgba(101, 207, 255, 0.35), 0 0 22px rgba(101, 207, 255, 0.18);
+}
+.nav-item.active::before {
+  left: -14px;
+  top: 10px;
+  bottom: 10px;
+  width: 4px;
+  border-radius: 0 4px 4px 0;
+  background: var(--grad);
+  box-shadow: 0 0 12px var(--accent);
+}
+.nav-item.active svg {
+  color: var(--accent);
+  filter: drop-shadow(0 0 6px rgba(101, 207, 255, 0.6));
+}
+.nav-tip {
+  position: absolute;
+  left: 60px;
+  top: 50%;
+  transform: translate(-6px, -50%);
+  white-space: nowrap;
+  background: rgba(14, 18, 28, 0.96);
+  border: 1px solid var(--line);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.15s, transform 0.15s var(--ease);
+  z-index: 20;
+}
+.nav-item:hover .nav-tip {
+  opacity: 1;
+  transform: translate(0, -50%);
+}
+.nav-sep {
+  width: 30px;
+  margin: 6px 0;
+}
+.side-account {
+  position: relative;
+  padding: 3px;
+  border-radius: 12px;
+  background: transparent;
+  border: 2px solid rgba(101, 207, 255, 0.35);
+}
+.side-account:hover {
+  border-color: var(--accent);
+  box-shadow: 0 0 16px rgba(101, 207, 255, 0.35);
+}
+.side-account .skin-head {
+  border-radius: 8px;
+}
+.side-account .dot {
+  position: absolute;
+  right: -4px;
+  bottom: -4px;
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #4a5163;
+  border: 2px solid #070a12;
+}
+.side-account .dot.on {
+  background: var(--ok);
+  box-shadow: 0 0 8px var(--ok);
+}
+
+/* drifting colour clouds behind every page */
+.aurora {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+.aurora i {
+  position: absolute;
+  width: 62vw;
+  height: 62vw;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.16;
+  animation: auroraDrift 26s ease-in-out infinite alternate;
+}
+.aurora i:nth-child(1) {
+  background: var(--accent);
+  top: -30vw;
+  right: -16vw;
+}
+.aurora i:nth-child(2) {
+  background: var(--accent2);
+  bottom: -34vw;
+  left: -18vw;
+  animation-duration: 33s;
+  animation-direction: alternate-reverse;
+}
+.aurora i:nth-child(3) {
+  background: #c36bff;
+  top: 30%;
+  left: 40%;
+  width: 34vw;
+  height: 34vw;
+  opacity: 0.07;
+  animation-duration: 41s;
+}
+@keyframes auroraDrift {
+  to {
+    transform: translate(-8vw, 6vw) scale(1.15);
+  }
+}
+body.no-blur .aurora {
+  display: none;
+}
+
+/* glass cards with a lift on hover */
+/* no backdrop blur on cards: over the moving background it was recomputed every frame */
+.card {
+  background: linear-gradient(180deg, rgba(20, 26, 38, 0.94), rgba(15, 19, 29, 0.94));
+  border: 1px solid var(--line);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+}
+.card.hover:hover {
+  background: linear-gradient(180deg, rgba(28, 36, 52, 0.96), rgba(20, 26, 38, 0.96));
+  border-color: rgba(101, 207, 255, 0.35);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(101, 207, 255, 0.12), 0 0 26px rgba(101, 207, 255, 0.1);
+}
+.btn {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.09);
+}
+.btn:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+.btn.primary {
+  background: var(--grad);
+  color: #04101a;
+  box-shadow: 0 4px 18px rgba(101, 207, 255, 0.28);
+}
+.btn.primary:hover:not(:disabled) {
+  background: var(--grad);
+  box-shadow: 0 6px 24px rgba(101, 207, 255, 0.45);
+}
+.tabs button.active {
+  border-bottom-color: transparent;
+  background-image: linear-gradient(90deg, var(--accent), var(--accent2));
+  background-size: 100% 2px;
+  background-repeat: no-repeat;
+  background-position: bottom;
+}
+input:focus,
+select:focus,
+textarea:focus {
+  box-shadow: 0 0 0 3px rgba(101, 207, 255, 0.18);
+}
+
+/* home: a full-bleed animated hero */
+.page:has(.hero-v2) {
+  padding-top: 0;
+}
+.hero.hero-v2 {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: stretch;
+  min-height: 400px;
+  margin: 0 -30px;
+  padding: 34px 40px 30px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  overflow: hidden;
+  isolation: isolate;
+}
+.hero-scene {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -2;
+}
+.hero-shade {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(90deg, rgba(5, 7, 13, 0.85) 0%, rgba(5, 7, 13, 0.35) 55%, rgba(5, 7, 13, 0.1) 100%),
+    linear-gradient(0deg, #05070d 0%, rgba(5, 7, 13, 0) 45%);
+}
+.hero-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 20px;
+}
+.hero-title {
+  font-size: 46px !important;
+  font-weight: 900 !important;
+  letter-spacing: 0.08em !important;
+  line-height: 1;
+  text-shadow: 0 0 40px rgba(101, 207, 255, 0.35);
+}
+.hero .grad-text,
+.grad-text {
+  background: var(--grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.hero-slogan {
+  margin-top: 6px;
+  font-size: 12px;
+  letter-spacing: 0.5em;
+  color: rgba(255, 255, 255, 0.6);
+}
+.hero-user {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 8px 14px 8px 8px;
+  border-radius: 14px;
+  background: rgba(10, 14, 24, 0.55);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(12px);
+}
+.hero-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.hero-launch {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.hero-status {
+  width: 100%;
+}
+.hero-stats {
+  display: flex;
+  gap: 26px;
+  padding: 12px 18px;
+  border-radius: 14px;
+  background: rgba(10, 14, 24, 0.55);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(12px);
+}
+.inst-chip {
+  font: inherit;
+  color: var(--text);
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 10px 14px;
+  border-radius: 14px;
+  cursor: pointer;
+  background: rgba(10, 14, 24, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  transition: border-color 0.2s, background 0.2s;
+}
+.inst-chip:hover {
+  border-color: var(--accent);
+  background: rgba(16, 22, 36, 0.8);
+}
+.inst-chip > svg:first-child {
+  color: var(--accent);
+}
+
+/* the launch button: gradient, glow, a shine passing over it */
+.play-btn {
+  position: relative;
+  overflow: hidden;
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: 0.24em;
+  padding: 18px 54px;
+  border-radius: 16px;
+  color: #04101a;
+  background: linear-gradient(135deg, var(--accent), var(--accent2), var(--accent));
+  background-size: 200% 200%;
+  animation: sheen 6s ease-in-out infinite;
+  box-shadow: 0 10px 40px rgba(101, 207, 255, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.25) inset;
+  transition: transform 0.15s var(--ease), box-shadow 0.2s, filter 0.15s;
+}
+.play-btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.55) 50%, transparent 70%);
+  transform: translateX(-120%);
+  animation: shine 3.6s ease-in-out infinite;
+}
+.play-btn:hover:not(:disabled) {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 14px 50px rgba(101, 207, 255, 0.6), 0 0 0 1px rgba(255, 255, 255, 0.35) inset;
+}
+.play-btn.running {
+  background: linear-gradient(135deg, #ff5c7a, #ff8a6b);
+  box-shadow: 0 10px 40px rgba(255, 92, 122, 0.4);
+}
+.page-head h1 {
+  font-size: 28px;
+  font-weight: 800;
+}
