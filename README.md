@@ -6,7 +6,9 @@
 Every PvP module is visual or informational. Nothing in Air Client plays for you: no reach,
 no aim, nothing drawn through walls.
 
-**Download:** see [Releases](https://github.com/totti-3/air-client/releases) · **Website:** https://totti-3.github.io/air-client/ (Windows 10/11, 64-bit).
+**Download:** see [Releases](https://github.com/totti-3/air-client/releases) (Windows 10/11, 64-bit)
+· **Website:** https://totti-3.github.io/air-client/
+· **Discord:** https://discord.gg/5mW5UckMF7
 
 ```
 AIR-CLIENT/

@@ -9,7 +9,7 @@ export const config = {
     { name: 'AirClient-0.1.0-setup.msi', note: 'Installer', size: '103 MB', url: 'https://github.com/totti-3/air-client/releases/latest/download/AirClient-0.1.0-setup.msi' },
     { name: 'AirClient-0.1.0-portable.exe', note: 'Portable, no install', size: '82 MB', url: 'https://github.com/totti-3/air-client/releases/latest/download/AirClient-0.1.0-portable.exe' },
   ],
-  discordUrl: '',
+  discordUrl: 'https://discord.gg/5mW5UckMF7',
   sourceUrl: 'https://github.com/totti-3/air-client',
   // the Minecraft versions the Air Client mod runs on
   versions: [
